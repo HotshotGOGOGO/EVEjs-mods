@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-29T12:23:09.163Z",
+  "publishedAt": "2026-11-29T12:29:41.517Z",
   "mods": [
     {
       "author": {
@@ -239,7 +239,7 @@
       "tags": [],
       "version": "0.18.5",
       "source": "MateralCMX/evejs-mod-bug-fixes",
-      "downloads": 1152,
+      "downloads": 1153,
       "cdnHits": 0
     },
     {
@@ -534,7 +534,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 880,
+      "downloads": 881,
       "cdnHits": 6
     },
     {
@@ -1253,7 +1253,7 @@
       ],
       "version": "1.0.10",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1506,
+      "downloads": 1507,
       "cdnHits": 2
     },
     {
@@ -1521,7 +1521,7 @@
       ],
       "version": "1.3.4",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 1882,
+      "downloads": 1883,
       "cdnHits": 6
     },
     {
@@ -1942,7 +1942,7 @@
       ],
       "version": "1.0.6",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 6,
+      "downloads": 7,
       "cdnHits": 0
     },
     {
@@ -2830,7 +2830,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 734,
+      "downloads": 735,
       "cdnHits": 0
     },
     {
@@ -3614,7 +3614,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 549,
+      "downloads": 550,
       "cdnHits": 6
     },
     {
@@ -3789,7 +3789,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "兼容261125.3/ 261126.2",
+      "changelog": "修复了一些已知问题",
       "conflicts": [],
       "delisted": false,
       "description": "泰坦可以装一个会战装备，所有堡垒类装备都改成10s一轮，消耗也等比下降；服务端启动时自动把会战装备的船型限制写进客户端 typedogma；同时解除高安星门旗舰限制、NPC 空间站泰坦/超级航母停靠限制，以及常规/任务/死亡空间加速轨道的船型限制。",
@@ -3798,7 +3798,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s/releases/download/v1.0.10/evejs-bastion-10s-1.0.10.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s/releases/download/v1.0.12/evejs-bastion-10s-1.0.12.zip"
         }
       ],
       "evejsVersions": [
@@ -3809,12 +3809,12 @@
       "highlights": [],
       "history": [],
       "id": "evejs-bastion-10s",
-      "publishedAt": "2026-11-28",
+      "publishedAt": "2026-11-29",
       "readme": [],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
       "requiresRestart": true,
-      "sha256": "b14fe9131241b0c855796bc082a9fbca1220e3b9b837dd96845ff5191de638d5",
-      "sizeBytes": 34786,
+      "sha256": "72e547bea9ee2815639cab8bb3824da59d44100bda7c1fa2600c13af36cbc8b7",
+      "sizeBytes": 35400,
       "tags": [
         "堡垒装备",
         "会战装备",
@@ -3825,7 +3825,7 @@
         "高安",
         "加速轨道"
       ],
-      "version": "1.0.10",
+      "version": "1.0.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
       "downloads": 111,
       "cdnHits": 0
@@ -3934,7 +3934,7 @@
       ],
       "version": "1.5.1",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 19,
+      "downloads": 20,
       "cdnHits": 0
     },
     {
@@ -4901,7 +4901,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "兼容261125.3/ 261126.2",
+      "changelog": "修复了一些已知问题",
       "conflicts": [],
       "delisted": false,
       "description": "在单机服里新增一艘米玛塔尔掠夺舰「魔狼级」（typeID 91901，克隆自恶狼级），与原版恶狼级并存。服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。",
@@ -4910,7 +4910,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.11/evejs-molang-class-1.0.11.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.14/evejs-molang-class-1.0.14.zip"
         }
       ],
       "evejsVersions": [
@@ -4921,18 +4921,18 @@
       "highlights": [],
       "history": [],
       "id": "evejs-molang-class",
-      "publishedAt": "2026-11-28",
+      "publishedAt": "2026-11-29",
       "readme": [
         "新增一艘**米玛塔尔掠夺舰「魔狼级」**，与原来的恶狼级并存。typeID `91901`，克隆自恶狼级 `28665`。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "requiresRestart": true,
-      "sha256": "789427bf15013ad789c7a5a2eaa8a2b507e766eaae62b32f19a413f61d5133ec",
+      "sha256": "ebe824ebfed60be3413fc7866fe75270d9a05c8ecb6b73f8b54e7bfbedf59737",
       "shots": [
         "shots/01-机库双船.png",
         "shots/02-特性.jpg"
       ],
-      "sizeBytes": 294103,
+      "sizeBytes": 295496,
       "tags": [
         "舰船",
         "掠夺舰",
@@ -4940,9 +4940,9 @@
         "新船",
         "魔狼级"
       ],
-      "version": "1.0.11",
+      "version": "1.0.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 165,
+      "downloads": 166,
       "cdnHits": 0
     }
   ],
@@ -4975,7 +4975,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "jL5H9x9tcX6k2gL1vATiS/RRXXWgS9k0CH7PLSwJUSFQ18izZVzbZr23Jo4hNHG7fikWrn34xr5+6P/9BbVrCA==",
-    "signedAt": "2026-11-29T12:23:09.169Z"
+    "sig": "Y1U43+4CO5RChd3B5ckgUWeFS3k5lLSRitKHtePJbfV/t3/e9Y2CscM3C+W6FLK4uNPwI0N7r/f7awI06bbjAg==",
+    "signedAt": "2026-11-29T12:29:41.523Z"
   }
 }
