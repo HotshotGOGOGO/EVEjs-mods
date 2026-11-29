@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-29T14:23:22.217Z",
+  "publishedAt": "2026-11-29T14:32:03.814Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 431,
+      "downloads": 432,
       "cdnHits": 0
     },
     {
@@ -239,7 +239,7 @@
       "tags": [],
       "version": "0.18.5",
       "source": "MateralCMX/evejs-mod-bug-fixes",
-      "downloads": 1155,
+      "downloads": 1156,
       "cdnHits": 0
     },
     {
@@ -1162,7 +1162,7 @@
       "tags": [],
       "version": "0.1.29",
       "source": "MateralCMX/evejs-mod-uua-f4",
-      "downloads": 73,
+      "downloads": 74,
       "cdnHits": 0
     },
     {
@@ -1521,7 +1521,7 @@
       ],
       "version": "1.3.4",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 1899,
+      "downloads": 1903,
       "cdnHits": 6
     },
     {
@@ -2143,7 +2143,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 47,
+      "downloads": 48,
       "cdnHits": 0
     },
     {
@@ -2831,7 +2831,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 738,
+      "downloads": 739,
       "cdnHits": 0
     },
     {
@@ -4797,7 +4797,7 @@
       ],
       "version": "1.1.21",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 484,
+      "downloads": 485,
       "cdnHits": 0
     },
     {
@@ -4902,7 +4902,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "更新了魔狼id 990001",
+      "changelog": "修复了一个bug",
       "conflicts": [],
       "delisted": false,
       "description": "在单机服里新增一艘米玛塔尔掠夺舰「魔狼级」（typeID 990001，克隆自恶狼级），与原版恶狼级并存。升级时自动把旧 91901/92100 的魔狼级物品迁到 990001；服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。",
@@ -4911,7 +4911,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.17/evejs-molang-class-1.0.17.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.19/evejs-molang-class-1.0.19.zip"
         }
       ],
       "evejsVersions": [
@@ -4928,12 +4928,12 @@
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "requiresRestart": true,
-      "sha256": "f1b991bd80e66684fb48e408d96eb28bcbabd523340536250a3e6f71feacb660",
+      "sha256": "95667b0f47e5448958162c17fc532b5184a9c6d3da94fdf888c6d5e6be050213",
       "shots": [
         "shots/01-机库双船.png",
         "shots/02-特性.jpg"
       ],
-      "sizeBytes": 299970,
+      "sizeBytes": 301921,
       "tags": [
         "舰船",
         "掠夺舰",
@@ -4941,7 +4941,7 @@
         "新船",
         "魔狼级"
       ],
-      "version": "1.0.17",
+      "version": "1.0.19",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "downloads": 184,
       "cdnHits": 0
@@ -4976,7 +4976,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "6k4mvETsbDzyyhyMB1G/4TUy3ga4gGcOVS82DDMlNWwMf0uATXuCc3JrILwoZcfWu+k4XPMtD/cx7BzNjP0oDA==",
-    "signedAt": "2026-11-29T14:23:22.223Z"
+    "sig": "g3eQqE4cZHzbjpRYc17Za7Ukik925RA4Syfk8FDMQm2OWLfECMtu0aNHAkYylMwmQv25CMtRxqVyXw5JvF9CDA==",
+    "signedAt": "2026-11-29T14:32:03.820Z"
   }
 }
