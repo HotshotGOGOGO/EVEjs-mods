@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1795958917315,
+  "modId": "chat-edge-lane-fix",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "7574e147149e"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "62Q4ODGwFKKvSrqWWh2mamIdJJiQ3zqT8I4MdRXFYt6eVW96IuJ/rK2gvL4axiECtq1pJARCEhfq6BcSNGgLAQ=="
+  }
+}

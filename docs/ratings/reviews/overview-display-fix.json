@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795083699084,
+  "generatedAt": 1795958891222,
   "modId": "overview-display-fix",
   "reviews": [],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "e77b556870b4"
+      "e77b556870b4",
+      "7574e147149e"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "rUYv4whJ1VcoGoTvTPdtBURd09QM4SZlSakdkG9+lQrS6qrd4J33rM9dbeNGijmoOyAvI0801xBth9VCBPnSBw=="
+    "sig": "jrpE8lYCsBl+4antaqxMAOBVgjvMSr0JLc1Fi6UmvdePY//y9+dlFoQSwSwWhUVkIwSt+D1MROf35euq2sIaAA=="
   }
 }

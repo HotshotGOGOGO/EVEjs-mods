@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1795958901264,
+  "modId": "belt-respawn-cooldown",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "7574e147149e"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "k8UDLxLWFjaGloHJQdlOT9UYLZ7OKahyr9Dnl35NxMVPYMK8L+uYN6udPUFKgSb3rsqZXYj4b78QalrWP93HBw=="
+  }
+}
