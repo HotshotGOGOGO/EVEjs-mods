@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795788401115,
+  "generatedAt": 1795927354785,
   "modId": "evejs-faction-sim",
   "reviews": [
     {
@@ -79,6 +79,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "oE2R0C0AOrR2IAJNW/AZ2toY/eXZKKr7UcnKKx70NPMdpgD8+vIUKZbpbTF8NXTTY+KX5vqqD19sx7js3fgJBA=="
+    "sig": "ySsVUo1KbtVhZIKmsTziOZBaCdT/E4XXD4UP08ywS9q20YuPePix4rYa75Bd4sZYeLpEZBOTNoTgAgLLqBtQAg=="
   }
 }

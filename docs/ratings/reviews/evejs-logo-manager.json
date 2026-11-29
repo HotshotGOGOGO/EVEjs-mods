@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1795927388529,
+  "modId": "evejs-logo-manager",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "56a306f59f0b"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "+p+GQjp7H9oYQnm0HUcGTsSFwYXdDX5LLPBhxSG6EiDg0JexThLbso+WbU0JqNj4QdcNEr2+hIFMz9ZR/F4qAw=="
+  }
+}

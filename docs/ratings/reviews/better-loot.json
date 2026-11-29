@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795733108573,
+  "generatedAt": 1795928754414,
   "modId": "better-loot",
   "reviews": [],
   "stars": {
@@ -13,6 +13,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "gITVdkGzmSFhBsmJfmw7ksEpSCl83oI7oI+Ye2TcDFBukPlHT4XJtNmrDxnTy0fcdVIFEtoYkRKKatpleaHlCA=="
+    "sig": "9z3cbEGE5UIXuz9+zqH0j2LjvIqXpKrLT5qtu2ItDW6SkWhUIwxuP1eWy8Bg138QCw6WxSY0lsaKH0/4Oc43AQ=="
   }
 }
