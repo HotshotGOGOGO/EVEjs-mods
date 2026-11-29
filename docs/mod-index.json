@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-29T12:29:41.517Z",
+  "publishedAt": "2026-11-29T12:34:21.237Z",
   "mods": [
     {
       "author": {
@@ -1896,7 +1896,7 @@
       ],
       "version": "1.1.7",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-      "downloads": 113,
+      "downloads": 116,
       "cdnHits": 0
     },
     {
@@ -1942,7 +1942,7 @@
       ],
       "version": "1.0.6",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 7,
+      "downloads": 9,
       "cdnHits": 0
     },
     {
@@ -4942,7 +4942,7 @@
       ],
       "version": "1.0.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 166,
+      "downloads": 167,
       "cdnHits": 0
     }
   ],
@@ -4975,7 +4975,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "Y1U43+4CO5RChd3B5ckgUWeFS3k5lLSRitKHtePJbfV/t3/e9Y2CscM3C+W6FLK4uNPwI0N7r/f7awI06bbjAg==",
-    "signedAt": "2026-11-29T12:29:41.523Z"
+    "sig": "YNR+VAhbXoA2iWMhXWdzDDT+0HA+JCCABFeFSeHfl1vKWc7zz0xHb3Bek9lsWQ6513DOB1kBi/2d9Ly81ahqCA==",
+    "signedAt": "2026-11-29T12:34:21.244Z"
   }
 }
