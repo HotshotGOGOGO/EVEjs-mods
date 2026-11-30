@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795958917315,
+  "generatedAt": 1796033744883,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -200,10 +200,10 @@
     },
     "evejs-dafeiyu-armory": {
       "stars": 1,
-      "comments": 0,
+      "comments": 1,
       "average": 5,
       "count": 1,
-      "withText": 0,
+      "withText": 1,
       "histogram": [
         0,
         0,
@@ -256,10 +256,10 @@
     },
     "evejs-jumpdrive-to-star": {
       "stars": 2,
-      "comments": 1,
+      "comments": 2,
       "average": 5,
       "count": 2,
-      "withText": 1,
+      "withText": 2,
       "histogram": [
         0,
         0,
@@ -294,6 +294,20 @@
         0,
         0,
         1
+      ]
+    },
+    "evejs-molang-class": {
+      "stars": 0,
+      "comments": 1,
+      "average": 0,
+      "count": 0,
+      "withText": 1,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0
       ]
     },
     "evejs-mtu-multi-target": {
@@ -395,17 +409,17 @@
       ]
     },
     "evejs-sleeper-drifters": {
-      "stars": 5,
-      "comments": 1,
+      "stars": 6,
+      "comments": 2,
       "average": 5,
-      "count": 5,
-      "withText": 1,
+      "count": 6,
+      "withText": 2,
       "histogram": [
         0,
         0,
         0,
         0,
-        5
+        6
       ]
     },
     "evejs-slimitem-name-wstring": {
@@ -493,17 +507,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 7,
+      "stars": 8,
       "comments": 6,
       "average": 5,
-      "count": 7,
+      "count": 8,
       "withText": 6,
       "histogram": [
         0,
         0,
         0,
         0,
-        7
+        8
       ]
     },
     "mobile-tractor-enhancement": {
@@ -636,6 +650,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "CD22kSK4i/GNTZfTejm/Fpj9y0YSxQv0FpuwZHgQV18ZKoZt88t+ueqaKdpSbpeH84+7JsTRCKF1mMVRtoccDQ=="
+    "sig": "tMAHovmEKdyFdhlMwfhdNovkybNMxnwGsl/fbITVh4YX3Crb3K/36DRZ9B+Vvyte/CTCwZRIK42RYaqKNxGKAA=="
   }
 }

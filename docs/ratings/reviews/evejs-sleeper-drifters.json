@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1794131423036,
+  "generatedAt": 1796014772837,
   "modId": "evejs-sleeper-drifters",
   "reviews": [
+    {
+      "id": "rv-1796014762047-16060",
+      "keyId": "b9b2aa0657d2",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.6.4",
+      "date": "2026-11-30",
+      "body": "新版本服务端命令不起作用提示EVE系统 > Unknown command: /psleeper. Use /help. Suggestions: //psleeper",
+      "edited": false
+    },
     {
       "id": "rv-1790915982249-23524",
       "keyId": "1382094598d9",
@@ -22,18 +34,19 @@
     }
   ],
   "stars": {
-    "count": 5,
+    "count": 6,
     "keys": [
       "1382094598d9",
       "bad8165273ee",
       "bc816da2a7bc",
       "c64b74aa5e7c",
-      "338bcd3a06a4"
+      "338bcd3a06a4",
+      "b9b2aa0657d2"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "4SzEtdFSbm4/Ka1uNHJw1qnMA+T27fOct7igcpXTg11nGoGNRWlO/NBAoJW4/xC/ovjIKBv3uKkM4UbSRqnzBA=="
+    "sig": "Epj0O4+03H9Xg8x7f8ytE+0HwaH3W+mxgRighKENmMGd+p3zQ3BpADCtNf2Lvlfu9h8KhTJu8TwAPYmJNpS/AQ=="
   }
 }

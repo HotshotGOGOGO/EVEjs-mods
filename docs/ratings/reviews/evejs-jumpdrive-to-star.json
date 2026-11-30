@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795958866740,
+  "generatedAt": 1796025038188,
   "modId": "evejs-jumpdrive-to-star",
   "reviews": [
+    {
+      "id": "rv-1796025035467-26232",
+      "keyId": "68fdba8f057b",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.22.0",
+      "date": "2026-11-30",
+      "body": "好用，就是图标不居中强迫症有点难受（",
+      "edited": false
+    },
     {
       "id": "rv-1794241788373-18120",
       "keyId": "bc816da2a7bc",
@@ -31,6 +43,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "C1VYImDm1d+TST5VFfDd4CnygcJGQ9ovtr1cqpX61DrAllUkx+VO4lTTdlQDR/NFg9zTqrmMsttlqtS9Z7lbBA=="
+    "sig": "zU7+j3DIHXMTLn3gERcxr1NEpe92tLu31TBf9el5FMRpfS5pstgMqiL5cJBuUj1psXJooUcrODtntN64QzdMAQ=="
   }
 }

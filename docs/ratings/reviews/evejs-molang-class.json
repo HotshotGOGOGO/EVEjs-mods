@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1796033744883,
+  "modId": "evejs-molang-class",
+  "reviews": [
+    {
+      "id": "rv-1796033743512-2268",
+      "keyId": "d3d7a79ab5e7",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.0.19",
+      "date": "2026-11-30",
+      "body": "这艘船的无人机加成部分是不是没有实装哦",
+      "edited": false
+    }
+  ],
+  "stars": {
+    "count": 0,
+    "keys": []
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "MhqTcm59XHa7T/qzb+JiD1Yoc+YFk8yIbC62XC51+RfUihU5V8V8/wsRFX1l7VD9eIrI1wryqCJdjY6VN3jeAQ=="
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795822964889,
+  "generatedAt": 1796018709157,
   "sponsors": [
     {
       "id": "sponsor-01",
@@ -301,11 +301,17 @@
       "name": "*那",
       "amount": 50,
       "currency": "CNY"
+    },
+    {
+      "id": "sponsor-51",
+      "name": "*壮",
+      "amount": 50,
+      "currency": "CNY"
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "TiHwOMold2U9qlbobQHe+s+iBumEG4Konv8CRkk9Tnr9gBV2xnC5UJHI1n1mJFTAt8hgc/OqndE4kij4ugxDDA=="
+    "sig": "hwLHbtE7sjNPDiMopCDS0lSMW8aU1ilG84T53MWexTo9i/VcKj2O2OmljRNPsmL2Os4ymOFTGtsFkCQ/lJuKCg=="
   }
 }
