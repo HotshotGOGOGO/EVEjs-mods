@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-01T07:04:24.438Z",
+  "publishedAt": "2026-12-01T07:08:48.439Z",
   "mods": [
     {
       "author": {
@@ -3675,7 +3675,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 279,
+      "downloads": 280,
       "cdnHits": 0
     },
     {
@@ -4091,7 +4091,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "工具",
-      "changelog": "适配261125.3及261126.2服务端",
+      "changelog": "适配261130.2服务端",
       "conflicts": [],
       "delisted": false,
       "description": "服务端与客户端的聊天通道会在某些情况下会半死，比如安装某些特定mod实现功能等，这个mod用于修复此bug",
@@ -4107,7 +4107,8 @@
         "261108.x",
         "261115.x",
         "261125.x",
-        "261126.x"
+        "261126.x",
+        "261130.x"
       ],
       "featured": false,
       "highlights": [
@@ -5027,7 +5028,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "/CIM5a9yLM7H1sT3guKj6eYEC7PPXIN/+lWzhWrQ/H6vhlz+fPBKRYYnzXNqDvorQJC/7eSTpFvjt0REZ2fTAA==",
-    "signedAt": "2026-12-01T07:04:24.445Z"
+    "sig": "7S++CHJvY96Rekn9+O9vqd4wv7Jw2bVAAUajRtPsMR3qTtXa++fcZOa7n/8d75rLWFatYaVUJX87/TMoYMJqAg==",
+    "signedAt": "2026-12-01T07:08:48.444Z"
   }
 }
