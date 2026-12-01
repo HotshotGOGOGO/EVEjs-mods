@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-01T06:59:56.710Z",
+  "publishedAt": "2026-12-01T07:04:24.438Z",
   "mods": [
     {
       "author": {
@@ -4100,7 +4100,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.2/chat-edge-lane-fix-1.0.2.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.3/chat-edge-lane-fix-1.0.3.zip"
         }
       ],
       "evejsVersions": [
@@ -4120,21 +4120,21 @@
       ],
       "history": [],
       "id": "chat-edge-lane-fix",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-12-01",
       "readme": [
         "客户端聊天连接偶尔会半死，比如 Alt-Tab、打开货舱/机库/牵引货柜、重登或网络抖动。服务器还在给它发消息并一直等确认，等待名额被占满后，聊天、斜杠命令和库存操作会一起卡几分钟。",
         "本模组给每条聊天消息最多等 5 秒，超时就断开卡住的连接，让后面的消息和指令继续。不改变聊天内容、游戏数据、物品和挖矿产出，可随时停用。"
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix",
       "requiresRestart": true,
-      "sha256": "8f2223ed4dde8d2e53d0f7f7a30e4736f231e1cda52e16374ab3aeb968f6a84d",
-      "sizeBytes": 15388,
+      "sha256": "5823bfb087f9063b9c2b64cb6506f48456cf84d5f18cbb79bf483a0075951802",
+      "sizeBytes": 18803,
       "tags": [
         "聊天",
         "修复",
         "服务器"
       ],
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
       "downloads": 276,
       "cdnHits": 0
@@ -4217,7 +4217,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.2/autopilot-warp-zero-1.0.2.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.3/autopilot-warp-zero-1.0.3.zip"
         }
       ],
       "evejsVersions": [
@@ -4236,20 +4236,20 @@
       ],
       "history": [],
       "id": "autopilot-warp-zero",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-12-01",
       "readme": [
         "自动导航到星门与空间站时，跃迁距离改为0米；最后一跳前往目标空间站时也直接跃迁到0米。"
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero",
       "requiresRestart": true,
-      "sha256": "767b3546d446f9712a4f93e0091b97243ad88a75a19a884ab2d8cba8b5e259ee",
-      "sizeBytes": 14518,
+      "sha256": "455bc443da8480881817d245fdced40f4c6351871cfe8e1465d212a9799b0592",
+      "sizeBytes": 18358,
       "tags": [
         "自动导航",
         "跃迁",
         "玩法"
       ],
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
       "downloads": 382,
       "cdnHits": 0
@@ -5027,7 +5027,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "V/l6fxZvNH6/LskTMznFIcGdfLpmQUIZcY6hb5HQCInEYWopB489Tgsgcip2URjBZbaVVW6uitQZp5Fuj+FfBg==",
-    "signedAt": "2026-12-01T06:59:56.715Z"
+    "sig": "/CIM5a9yLM7H1sT3guKj6eYEC7PPXIN/+lWzhWrQ/H6vhlz+fPBKRYYnzXNqDvorQJC/7eSTpFvjt0REZ2fTAA==",
+    "signedAt": "2026-12-01T07:04:24.445Z"
   }
 }
