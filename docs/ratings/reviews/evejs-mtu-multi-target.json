@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1794932020471,
+  "generatedAt": 1796067225143,
   "modId": "evejs-mtu-multi-target",
   "reviews": [],
   "stars": {
@@ -12,6 +12,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "STO43Iahh4D+Rfxwmff+u9tgHPkVkHWuuRyqDkmvTXMK8KgMpnf3mW37Hakbr2HHwdMm6fFJ8bwkIV0aNZBACw=="
+    "sig": "LQ8Eqhqir20zfykZWtnlnlWrtLzcEl4BeuLiL3enRNQpOBi1wI8f9s4DLVXWOI4uBwYP9JGtkcbPi+dsexISBA=="
   }
 }

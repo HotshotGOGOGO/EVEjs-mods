@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795927354785,
+  "generatedAt": 1796101985901,
   "modId": "evejs-faction-sim",
   "reviews": [
+    {
+      "id": "rv-1796101982440-3140",
+      "keyId": "68fdba8f057b",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "0.5.2",
+      "date": "2026-12-01",
+      "body": "根本原因很明确：evejs-faction-sim 的 SQLite 事务卡死了。从 2 次增加到 11 次，说明是数据量增长导致的：faction-sim 在处理合同结算时，SQLite 事务越来越慢，最终超过了 scheduler 的 10 秒上限。这是典型的数据累积型性能问题。服务端启动失败，所以网关代理的健康检查不断失败，表现为“挂了”。",
+      "edited": false
+    },
     {
       "id": "rv-1794705693364-7444",
       "keyId": "0f2df1fe629c",
@@ -79,6 +91,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "ySsVUo1KbtVhZIKmsTziOZBaCdT/E4XXD4UP08ywS9q20YuPePix4rYa75Bd4sZYeLpEZBOTNoTgAgLLqBtQAg=="
+    "sig": "oITANUiZ2iCE9ZmesIzK4lJf7PfgvUxAcgCUKgIMVeloWz/zzowuCojy6RFVwG4IVv9xO5Z+++0AfhtiH7vmAQ=="
   }
 }

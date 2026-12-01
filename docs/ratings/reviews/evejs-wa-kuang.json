@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1794241836714,
+  "generatedAt": 1796095240491,
   "modId": "evejs-wa-kuang",
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "rv-1796095237520-18676",
+      "keyId": "e15b656155cd",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.5.64",
+      "date": "2026-12-01",
+      "body": "为什么抛出来的矿我拿不起来",
+      "edited": false
+    }
+  ],
   "stars": {
     "count": 1,
     "keys": [
@@ -12,6 +25,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "ews0+0G/0p084JbbRDwZT/O3IirkyTssxfNcIlmh0Cd6vTknR1R4PGcQyIX6CxZERfZptwzTggaeds4tyPDXAg=="
+    "sig": "8zgIH85rR0yuNSQHFwz8i8kQGTCJBj1SZ6lxasvWJ+VAj4HxuyRtJ6WjWVO8Jb+qrP46vOg3sXxM5xz77SNeCw=="
   }
 }
