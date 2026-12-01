@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-01T10:11:47.712Z",
+  "publishedAt": "2026-12-01T10:17:28.445Z",
   "mods": [
     {
       "author": {
@@ -4028,7 +4028,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 388,
+      "downloads": 389,
       "cdnHits": 0
     },
     {
@@ -4137,7 +4137,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 288,
+      "downloads": 289,
       "cdnHits": 0
     },
     {
@@ -4200,7 +4200,7 @@
       ],
       "version": "1.1.1",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 249,
+      "downloads": 251,
       "cdnHits": 0
     },
     {
@@ -4253,7 +4253,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 399,
+      "downloads": 400,
       "cdnHits": 0
     },
     {
@@ -4369,7 +4369,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 524,
+      "downloads": 525,
       "cdnHits": 2
     },
     {
@@ -4996,7 +4996,7 @@
       ],
       "version": "1.0.21",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 227,
+      "downloads": 228,
       "cdnHits": 0
     }
   ],
@@ -5029,7 +5029,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "64ZRj0/8oH23rmEg5NwUENGAVBL0dwdI8Cts+m+TcBoU/7VE85DY+KUKNRoJj8vYtXmaNfDxx7VINEaUux1ECQ==",
-    "signedAt": "2026-12-01T10:11:47.718Z"
+    "sig": "qoTitiXM3T1OmE8HS3vnZ7knVVS5nrvOoFQPFY6Ky9a1fZUdcOkN1x4lMVwaY2C69zqEPjYN9hj7saXX5PbhBQ==",
+    "signedAt": "2026-12-01T10:17:28.451Z"
   }
 }
