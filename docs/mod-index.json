@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T04:53:47.940Z",
+  "publishedAt": "2026-12-02T06:20:45.656Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.0",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 0,
+      "downloads": 6,
       "cdnHits": 0
     },
     {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.2",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 0,
+      "downloads": 4,
       "cdnHits": 0
     },
     {
@@ -370,7 +370,7 @@
       ],
       "version": "1.1.10",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2179,
+      "downloads": 2180,
       "cdnHits": 0
     },
     {
@@ -1434,7 +1434,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 850,
+      "downloads": 853,
       "cdnHits": 0
     },
     {
@@ -1606,7 +1606,7 @@
       ],
       "version": "1.3.4",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2089,
+      "downloads": 2097,
       "cdnHits": 6
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 227,
+      "downloads": 230,
       "cdnHits": 0
     },
     {
@@ -1840,7 +1840,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 501,
+      "downloads": 505,
       "cdnHits": 6
     },
     {
@@ -2030,7 +2030,7 @@
       ],
       "version": "1.0.9",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 54,
+      "downloads": 55,
       "cdnHits": 0
     },
     {
@@ -2327,7 +2327,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 227,
+      "downloads": 235,
       "cdnHits": 0
     },
     {
@@ -2827,7 +2827,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 447,
+      "downloads": 451,
       "cdnHits": 0
     },
     {
@@ -3165,7 +3165,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 625,
+      "downloads": 630,
       "cdnHits": 12
     },
     {
@@ -3303,7 +3303,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 234,
+      "downloads": 237,
       "cdnHits": 0
     },
     {
@@ -3767,7 +3767,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 316,
+      "downloads": 318,
       "cdnHits": 0
     },
     {
@@ -3874,7 +3874,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 392,
+      "downloads": 396,
       "cdnHits": 6
     },
     {
@@ -4030,7 +4030,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 124,
+      "downloads": 127,
       "cdnHits": 0
     },
     {
@@ -4122,7 +4122,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 443,
+      "downloads": 445,
       "cdnHits": 0
     },
     {
@@ -4231,7 +4231,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 323,
+      "downloads": 324,
       "cdnHits": 0
     },
     {
@@ -4347,7 +4347,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 440,
+      "downloads": 441,
       "cdnHits": 0
     },
     {
@@ -4901,17 +4901,17 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 727,
+      "downloads": 730,
       "cdnHits": 9
     },
     {
       "author": {
-        "id": "au-mwhvr4ds3ji8",
-        "keyId": "1e74f0de8f5f",
+        "id": "au-mwxfmuhq1j5p",
+        "keyId": "8ffff1ca5559",
         "name": "Mimataer"
       },
       "category": "玩法",
-      "changelog": "",
+      "changelog": "适配261130.2版本",
       "conflicts": [],
       "delisted": false,
       "description": "按 EVE University wiki 还原全部 DED 远征：异常触发、站点生成、房间刷怪、Boss 掉落与星际代理处显示。本包只含远征内容。",
@@ -4920,30 +4920,31 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.1.21/evejs-yuan-zheng-1.1.21.zip"
+          "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.0/evejs-yuan-zheng-1.2.0.zip"
         }
       ],
       "evejsVersions": [
-        "261115.x"
+        "261115.x",
+        "261130.x"
       ],
       "featured": false,
       "highlights": [],
       "history": [],
       "id": "evejs-yuan-zheng",
-      "publishedAt": "2026-11-21",
+      "publishedAt": "2026-12-02",
       "readme": [
         "- 聊天框输入 `/escalate client-dungeon:2477` 可在当前星系生成对应站点\n- 生成后打开远征日志，跃迁到站点并沿加速轨道推进\n- 击败最后一间首领即可完成；建筑首领被毁后原地出现货柜",
         "其它命令：`/dungeon`（当前星系活动副本状态）、`/dungeonpurge [all|id...]`（清掉卡住的实例，任务实例跳过）、`/dungeonrefresh [all]`（清完并立刻重刷）、`/sitehere`、`/sitegates`、`/purgeexpeditions`（清理本角色远征）。"
       ],
       "repo": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng",
       "requiresRestart": true,
-      "sha256": "fe7e6042c4f776e680bb4aa4302a8e526c5c1816301c9da9151fdadd286c6073",
-      "sizeBytes": 97039,
+      "sha256": "ab73d09da2265873d12e64130d2ba00b01fd7f33da8d172aa4bb4606c4171066",
+      "sizeBytes": 110372,
       "tags": [
         "远征",
         "DED"
       ],
-      "version": "1.1.21",
+      "version": "1.2.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
       "downloads": 522,
       "cdnHits": 0
@@ -5124,7 +5125,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "mwv2QfaWQjRoaW9foyBlQS08+cpI5YahHrP23cgEE3+C8R5rzR9H+bM7WyqWvPVd4XZnVaGNARxwWg1EiFiECQ==",
-    "signedAt": "2026-12-02T04:53:47.948Z"
+    "sig": "zC+mCtAY/0hLSdxB9dwfFszZCkwDNzyLpMkP8e1XQRwqoWo0XghqT0qOeBY730YVsreQjHYIQeVLZ+EzXC7VCQ==",
+    "signedAt": "2026-12-02T06:20:45.663Z"
   }
 }
