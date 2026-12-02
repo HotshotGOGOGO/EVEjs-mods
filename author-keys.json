@@ -208,5 +208,11 @@
     "publicKey": "",
     "repo": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
     "firstSeen": "2026-11-27"
+  },
+  "au-mwz4y4jshbre": {
+    "keyId": "68fdba8f057b",
+    "publicKey": "",
+    "repo": "ZherryAbyss/evejs-mod-evejs-autotrade",
+    "firstSeen": "2026-12-02"
   }
 }
