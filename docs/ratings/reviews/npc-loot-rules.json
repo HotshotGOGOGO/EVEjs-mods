@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1796160034152,
+  "modId": "npc-loot-rules",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "c1535d7d0415"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "20Owny4lSe5Ha8ahqmpDkxLe3kquPisXoNmqEJlTmR4D4m3jFFM9O3yOjKbL31fHi2PvJnICvdep2bcSMZPBBA=="
+  }
+}

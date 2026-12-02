@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795799890801,
+  "generatedAt": 1796148884513,
   "modId": "evejs-ded-ladder",
   "reviews": [
     {
@@ -29,12 +29,14 @@
     }
   ],
   "stars": {
-    "count": 0,
-    "keys": []
+    "count": 1,
+    "keys": [
+      "d67bd04bf655"
+    ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "xMVCFpTs2TzWr9j9K6acpiPyOX515EiRu3hH/nEzejpSB+u3SkADN/99Ng5yYmL02yMkPtEurSN8keGGdqT8DQ=="
+    "sig": "OnghPC3lw8bUVfSDPCyafqIYOOHJZ9TidwZMzrJaQlE4XyypjgZ7SMt1tX7Mmhu8221JPyqNuCr6pUXiHUuODA=="
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796018709157,
+  "generatedAt": 1796116912608,
   "sponsors": [
     {
       "id": "sponsor-01",
@@ -307,11 +307,17 @@
       "name": "*壮",
       "amount": 50,
       "currency": "CNY"
+    },
+    {
+      "id": "sponsor-52",
+      "name": "东成西就",
+      "amount": 20,
+      "currency": "CNY"
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "hwLHbtE7sjNPDiMopCDS0lSMW8aU1ilG84T53MWexTo9i/VcKj2O2OmljRNPsmL2Os4ymOFTGtsFkCQ/lJuKCg=="
+    "sig": "W4sT68cv8xx8mIH5CJvO1P3SC/g4lS7IfMTRx4NLvbv+DzAlTEgUnzfpW4USevH6K4xzpJXht0Gf/tgvPwzKDQ=="
   }
 }

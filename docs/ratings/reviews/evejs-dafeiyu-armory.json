@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796032873345,
+  "generatedAt": 1796121783461,
   "modId": "evejs-dafeiyu-armory",
   "reviews": [
+    {
+      "id": "rv-1796121779871-17640",
+      "keyId": "5f88d0f7fb5e",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.8.3",
+      "date": "2026-12-01",
+      "body": "15453 和22893 这个两个在游戏里没有效果一个是无人机，一个是势力装备",
+      "edited": false
+    },
     {
       "id": "rv-1796032870996-2268",
       "keyId": "d3d7a79ab5e7",
@@ -13,7 +25,12 @@
       "version": "1.8.3",
       "date": "2026-11-30",
       "body": "我遇见会与国服导入的无人机及对应无人机装备冲突",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-01",
+        "body": "具体是哪方面的冲突？",
+        "edited": false
+      }
     }
   ],
   "stars": {
@@ -25,6 +42,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "zyYINkHgpqnHI3iuAqbmEC9JeMlxs2s1OMyVnjKntAuLj4AZMPjrxxb4HYCbRnQuKfwqx/nWECuXVqrqsEXvCA=="
+    "sig": "MU7rl51Thm1JSbcFWou3Divh4+uxvSgQWaYq6idW1DZKX/KjkdDxrQGKAMytOG516QGrJkiIfbTW0K4DLEScAA=="
   }
 }

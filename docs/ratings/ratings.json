@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796101985901,
+  "generatedAt": 1796184035628,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -200,10 +200,10 @@
     },
     "evejs-dafeiyu-armory": {
       "stars": 1,
-      "comments": 1,
+      "comments": 2,
       "average": 5,
       "count": 1,
-      "withText": 1,
+      "withText": 2,
       "histogram": [
         0,
         0,
@@ -213,17 +213,17 @@
       ]
     },
     "evejs-ded-ladder": {
-      "stars": 0,
+      "stars": 1,
       "comments": 2,
-      "average": 0,
-      "count": 0,
+      "average": 5,
+      "count": 1,
       "withText": 2,
       "histogram": [
         0,
         0,
         0,
         0,
-        0
+        1
       ]
     },
     "evejs-faction-sim": {
@@ -452,10 +452,10 @@
     },
     "evejs-wa-kuang": {
       "stars": 1,
-      "comments": 1,
+      "comments": 3,
       "average": 5,
       "count": 1,
-      "withText": 1,
+      "withText": 3,
       "histogram": [
         0,
         0,
@@ -508,10 +508,10 @@
     },
     "mission-content-repair": {
       "stars": 9,
-      "comments": 6,
+      "comments": 7,
       "average": 5,
       "count": 9,
-      "withText": 6,
+      "withText": 7,
       "histogram": [
         0,
         0,
@@ -535,6 +535,20 @@
       ]
     },
     "npc-loot-mutation": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "npc-loot-rules": {
       "stars": 1,
       "comments": 0,
       "average": 5,
@@ -650,6 +664,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "PFcbazP9mw1b4qzdjiJh3dz1pN9SoSwbRmXSU/ODu6p7w3+glx58P/9UBYvehPNBhJSq5NPH4mfJhAFVhkU1Bw=="
+    "sig": "6ouUwvNjodiBHav2nP8/BHy/preXqKHZUHgzB5Q8LZhSJC+X7Q47Cf7fEE/ZzQ7FV3FxDAW20lE10sNKVJe9AA=="
   }
 }

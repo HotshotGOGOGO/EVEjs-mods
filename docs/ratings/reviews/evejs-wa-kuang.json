@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796095240491,
+  "generatedAt": 1796184004563,
   "modId": "evejs-wa-kuang",
   "reviews": [
+    {
+      "id": "rv-1796184002629-17988",
+      "keyId": "4ca52951d2b9",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.5.64",
+      "date": "2026-12-02",
+      "body": "不会挖月矿呢",
+      "edited": false
+    },
     {
       "id": "rv-1796095237520-18676",
       "keyId": "e15b656155cd",
@@ -13,6 +25,18 @@
       "version": "1.5.64",
       "date": "2026-12-01",
       "body": "为什么抛出来的矿我拿不起来",
+      "edited": false
+    },
+    {
+      "id": "rv-1796124697574-40608",
+      "keyId": "8596438f3c87",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.5.64",
+      "date": "2026-12-01",
+      "body": "怎么让他们消失？",
       "edited": false
     }
   ],
@@ -25,6 +49,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "8zgIH85rR0yuNSQHFwz8i8kQGTCJBj1SZ6lxasvWJ+VAj4HxuyRtJ6WjWVO8Jb+qrP46vOg3sXxM5xz77SNeCw=="
+    "sig": "BKMh7PeecSnT4oHLpLSlOWVE/ndaldWHVF5fPgrlzbsmnGow2WsW/AFPDOgoXfu6pQ2uscgUpCBW5PJ9+BvMCQ=="
   }
 }

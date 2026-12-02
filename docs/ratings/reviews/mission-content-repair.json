@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796079583500,
+  "generatedAt": 1796109388810,
   "modId": "mission-content-repair",
   "reviews": [
+    {
+      "id": "rv-1796109387465-3908",
+      "keyId": "635a63476311",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.3.4",
+      "date": "2026-12-01",
+      "body": "姐妹会剧情任务 跟踪还是扫描 与修女对话出来的是空白界面 无法进行",
+      "edited": false
+    },
     {
       "id": "rv-1795944967981-13412",
       "keyId": "71bbdd363397",
@@ -113,6 +125,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "rjsTCbWnbn1eVJsn4xlVG1sCD9JaG4eN8v1Jc16P+QEI7FYtF2akWjAOa8HwPmsx7ayWJV6hWSvXSd3nlRp8AQ=="
+    "sig": "TVg2w0WCIDb0Zy2yTHhIMdWMiyQbAy3r+mrXk0bIiJNt7nSY3orvr7YoTn/+Gf+QDt6+aXOyuMUTkLNpHkIRBw=="
   }
 }
