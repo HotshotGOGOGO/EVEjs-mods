@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T11:41:53.006Z",
+  "publishedAt": "2026-12-02T11:45:54.391Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 461,
+      "downloads": 462,
       "cdnHits": 0
     },
     {
@@ -1035,7 +1035,7 @@
       "tags": [],
       "version": "0.2.3",
       "source": "MateralCMX/evejs-mod-npc-extension-core",
-      "downloads": 292,
+      "downloads": 293,
       "cdnHits": 0
     },
     {
@@ -1129,7 +1129,7 @@
       "tags": [],
       "version": "0.6.1",
       "source": "huihuangdi/evejs-mod-npc-loot-mutation-ext",
-      "downloads": 268,
+      "downloads": 269,
       "cdnHits": 0
     },
     {
@@ -1176,7 +1176,7 @@
       "tags": [],
       "version": "0.1.7",
       "source": "MateralCMX/evejs-mod-npc-loot-rules",
-      "downloads": 508,
+      "downloads": 509,
       "cdnHits": 0
     },
     {
@@ -1311,7 +1311,7 @@
       "tags": [],
       "version": "0.1.29",
       "source": "MateralCMX/evejs-mod-uua-f4",
-      "downloads": 85,
+      "downloads": 86,
       "cdnHits": 0
     },
     {
@@ -1644,7 +1644,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 571,
+      "downloads": 573,
       "cdnHits": 0
     },
     {
@@ -2342,7 +2342,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 87,
+      "downloads": 88,
       "cdnHits": 0
     },
     {
@@ -3818,7 +3818,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 652,
+      "downloads": 653,
       "cdnHits": 6
     },
     {
@@ -5012,7 +5012,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 738,
+      "downloads": 739,
       "cdnHits": 9
     },
     {
@@ -5236,7 +5236,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "vdGeU6mz39b/vxoo/9ObXgvItcImRwx67ebgvu/1FwLEQlzgDbeev2V70y2L9YPY19gS3s+lTziYvvSZ/tsJDQ==",
-    "signedAt": "2026-12-02T11:41:53.013Z"
+    "sig": "/euxfaN9dLTQXZk7zInRsmEe3dkFkBdeStHZXyQ6Hu0ygyowZjxCaJZIP8k66zd1fAnKhIwgr4fVE31sqbExBg==",
+    "signedAt": "2026-12-02T11:45:54.397Z"
   }
 }
