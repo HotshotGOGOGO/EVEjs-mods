@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T15:30:49.693Z",
+  "publishedAt": "2026-12-02T16:08:26.920Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.1",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 23,
+      "downloads": 24,
       "cdnHits": 0
     },
     {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.3",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 15,
+      "downloads": 16,
       "cdnHits": 0
     },
     {
@@ -380,20 +380,22 @@
         "name": "波坤太叔"
       },
       "category": "工具",
-      "changelog": "更新至261115.2",
+      "changelog": "兼容261130.2，修复一些BUG",
       "conflicts": [],
       "delisted": false,
-      "description": "这是一个在游戏内自动采矿,自动压缩的工具",
+      "description": "游戏内自动采矿、自动压缩、自动搬运与 PVE 作业工具：支持舰队指挥、临时采矿指令、装备计时、舰队矿物处理与飞行员/舰队统计。左侧工具栏固定 ⛏ 采矿按钮一键打开设置，也可用 /AutoMining。",
       "displayName": "evejs-AutoMining",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/diguo520/evejs-mod-evejs-automining/releases/download/v1.0.22/evejs-automining-1.0.22.zip"
+          "url": "https://github.com/diguo520/evejs-mod-evejs-automining/releases/download/v1.0.24/evejs-automining-1.0.24.zip"
         }
       ],
       "evejsVersions": [
-        "261115.2"
+        "261115.2",
+        "261126.2",
+        "261130.2"
       ],
       "featured": false,
       "highlights": [
@@ -405,14 +407,14 @@
       ],
       "history": [],
       "id": "evejs-automining",
-      "publishedAt": "2026-11-17",
+      "publishedAt": "2026-12-02",
       "readme": [
         "这是一个在游戏内自动采矿,自动压缩的工具。\n-将本MOD放在所有MOD之后进行加载。\n- 进入游戏后，左侧工具栏（Neocom）会固定一个 ⛏ 采矿按钮，单击即可打开设置窗口。\n- 该按钮属于工具栏的「固定按钮区」，显示在左侧工具栏**底部**（时钟上方），不\n  在顶部的主图标列表里；鼠标悬停会显示「自动采矿」。\n- 也可以使用聊天命令：/AutoMining（不分大小写）打开工具。\n- 界面、状态与矿名会跟随客户端语言自动翻译；矿名使用客户端官方中文名称。",
         "> 若看不到左侧 ⛏ 按钮：请先彻底关闭游戏客户端与服务器进程，再通过启动器重新启动（服务器与客户端都要重启，客户端更新内容在登录握手中下发）。"
       ],
       "repo": "https://github.com/diguo520/evejs-mod-evejs-automining",
       "requiresRestart": true,
-      "sha256": "7c433f5c5911e14eb4eeec967f3886d1044863dc6b0ba97b0f652163cc8d3516",
+      "sha256": "9a667cc7eef738776c2d8d16b6c7d41ea4df7fcd13b82c5efdee98a254aa671a",
       "shots": [
         "shots/20261014040854757.png",
         "shots/20261014040923577.png",
@@ -424,13 +426,13 @@
         "shots/20261014041009889.png",
         "shots/20261014041016641.png"
       ],
-      "sizeBytes": 12315547,
+      "sizeBytes": 13662577,
       "tags": [
         "自动",
         "采矿",
         "压缩"
       ],
-      "version": "1.0.22",
+      "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
       "downloads": 1801,
       "cdnHits": 2724
@@ -618,7 +620,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 951,
+      "downloads": 952,
       "cdnHits": 6
     },
     {
@@ -802,7 +804,7 @@
       ],
       "version": "1.0.4",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 109,
+      "downloads": 123,
       "cdnHits": 0
     },
     {
@@ -1357,7 +1359,7 @@
       ],
       "version": "1.2.1",
       "source": "ZherryAbyss/evejs-mod-evejs-viewjitaorders",
-      "downloads": 9,
+      "downloads": 10,
       "cdnHits": 0
     },
     {
@@ -1717,7 +1719,7 @@
       ],
       "version": "1.3.4",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2114,
+      "downloads": 2116,
       "cdnHits": 6
     },
     {
@@ -1859,7 +1861,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 239,
+      "downloads": 240,
       "cdnHits": 0
     },
     {
@@ -1951,7 +1953,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 517,
+      "downloads": 518,
       "cdnHits": 6
     },
     {
@@ -2292,7 +2294,7 @@
       ],
       "version": "1.9.3",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 277,
+      "downloads": 280,
       "cdnHits": 0
     },
     {
@@ -2438,7 +2440,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 249,
+      "downloads": 250,
       "cdnHits": 0
     },
     {
@@ -3032,7 +3034,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 827,
+      "downloads": 829,
       "cdnHits": 0
     },
     {
@@ -3230,7 +3232,7 @@
       "tags": [],
       "version": "0.7.3",
       "source": "huihuangdi/evejs-mod-evejs-scylla-marauder",
-      "downloads": 129,
+      "downloads": 130,
       "cdnHits": 0
     },
     {
@@ -3818,7 +3820,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 658,
+      "downloads": 659,
       "cdnHits": 6
     },
     {
@@ -4181,7 +4183,7 @@
       "tags": [],
       "version": "1.6.0",
       "source": "Jasper377/evejs-mod-evejs-acspecialbattleship",
-      "downloads": 694,
+      "downloads": 695,
       "cdnHits": 0
     },
     {
@@ -4286,7 +4288,7 @@
       ],
       "version": "1.0.0",
       "source": "xfeiyu4008/evejs-mod-evejs-perfect-mutation-261028",
-      "downloads": 203,
+      "downloads": 204,
       "cdnHits": 0
     },
     {
@@ -4776,7 +4778,7 @@
       ],
       "version": "1.0.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 91,
+      "downloads": 95,
       "cdnHits": 0
     },
     {
@@ -5057,7 +5059,7 @@
       ],
       "version": "1.2.1",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 554,
+      "downloads": 563,
       "cdnHits": 0
     },
     {
@@ -5203,7 +5205,7 @@
       ],
       "version": "1.0.21",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 263,
+      "downloads": 264,
       "cdnHits": 0
     }
   ],
@@ -5236,7 +5238,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "SLoUrh3KexW0hEi7B5bjo+e4de8sJZm4NefDVSEq/iDmbR700oeDWn7Dje0uaR8x+3ElrogFSPzgYj4Mx21FBA==",
-    "signedAt": "2026-12-02T15:30:49.700Z"
+    "sig": "tpQ7cZ7oBsSxwVkNsHh3VyngeKIN9Z5Bdr0uXWY5PoOlG1cXP2IcCxxsMDhe2/8dePZo9xN8+Ko5tJZjI9u3Bg==",
+    "signedAt": "2026-12-02T16:08:26.926Z"
   }
 }
