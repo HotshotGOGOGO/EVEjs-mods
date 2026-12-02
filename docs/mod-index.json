@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T07:00:28.488Z",
+  "publishedAt": "2026-12-02T07:34:13.887Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.0",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 6,
+      "downloads": 7,
       "cdnHits": 0
     },
     {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.2",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 5,
+      "downloads": 6,
       "cdnHits": 0
     },
     {
@@ -370,7 +370,7 @@
       ],
       "version": "1.1.10",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2180,
+      "downloads": 2181,
       "cdnHits": 0
     },
     {
@@ -618,7 +618,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 940,
+      "downloads": 941,
       "cdnHits": 6
     },
     {
@@ -747,7 +747,7 @@
         "name": "keleha"
       },
       "category": "玩法",
-      "changelog": "",
+      "changelog": "修正兼容版本声明为 261130.2；无代码改动。",
       "conflicts": [],
       "delisted": false,
       "description": "【衍生维护版：基于 xuenaimiao 的 evejs-faction-sim v0.5.2（原清单署名：指挥官）修改维护，非原作者发布；原作者声明见 NOTICE.md，继续适用】【仅限本机／内网使用，禁止用于公开或收费服务器】【整合版：一个 mod 装齐】NPC 势力模拟，把以前要分开装的几个合成了一个：势力模拟本体（像玩家一样的 NPC 势力：独立推演线程按事件推进势力数据 faction.sqlite，为每个势力建机器人账号、角色、公司和联盟，本机面板 127.0.0.1:26410，聊天命令 /faction） + 舰队模板（原 evejs-npc-fleet：整队生成 / 阵型 / 整队跃迁，/npcfleet） + 性能修复（原 evejs-perf-fix：空间帧循环 / 锁定扫描 / NPC 存储） + 舰长室 PoC（原 evejs-captains-quarters，/cq）。只装这一个就够了，不用再单独装那三个；如果你以前单独装过它们并且还启用着，整合版里自带的那份自动不加载，用你单独装的，不会冲突。只在内存中打补丁，不改任何文件；分项开关 EVEJS_MOD_FACTIONSIM=0、EVEJS_MOD_NPCFLEET=0、EVEJS_MOD_PERFFIX=0、EVEJS_MOD_CQ=0。首次启动数据库为空时自动按「开放宇宙」剧本开局，面板有「入门」页。",
@@ -756,12 +756,11 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.0/evejs-faction-sim-fork-1.0.0.zip"
+          "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.2/evejs-faction-sim-fork-1.0.2.zip"
         }
       ],
       "evejsVersions": [
-        "261018.1",
-        "261028.1"
+        "261130.2"
       ],
       "featured": false,
       "highlights": [
@@ -792,8 +791,8 @@
       ],
       "repo": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork",
       "requiresRestart": true,
-      "sha256": "3873fcb63294ecea05e8b908492966183f655fc55abee804f9c482c55616733c",
-      "sizeBytes": 13891671,
+      "sha256": "b0e7c39686f3ac1df97f5eaab732f01c04edaf21b81ad9dd0624eece04f8be64",
+      "sizeBytes": 13891777,
       "tags": [
         "NPC",
         "势力",
@@ -801,9 +800,9 @@
         "舰队",
         "性能"
       ],
-      "version": "1.0.0",
+      "version": "1.0.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 0,
+      "downloads": 2,
       "cdnHits": 0
     },
     {
@@ -1036,7 +1035,7 @@
       "tags": [],
       "version": "0.2.3",
       "source": "MateralCMX/evejs-mod-npc-extension-core",
-      "downloads": 290,
+      "downloads": 291,
       "cdnHits": 0
     },
     {
@@ -1546,7 +1545,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 854,
+      "downloads": 859,
       "cdnHits": 0
     },
     {
@@ -1718,7 +1717,7 @@
       ],
       "version": "1.3.4",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2098,
+      "downloads": 2099,
       "cdnHits": 6
     },
     {
@@ -1860,7 +1859,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 230,
+      "downloads": 231,
       "cdnHits": 0
     },
     {
@@ -2142,7 +2141,7 @@
       ],
       "version": "1.0.9",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 55,
+      "downloads": 56,
       "cdnHits": 0
     },
     {
@@ -2439,7 +2438,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 236,
+      "downloads": 237,
       "cdnHits": 0
     },
     {
@@ -2538,7 +2537,7 @@
       ],
       "version": "1.5.1",
       "source": "huihuangdi/evejs-mod-evejs-attribute-editor",
-      "downloads": 376,
+      "downloads": 377,
       "cdnHits": 0
     },
     {
@@ -3986,7 +3985,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 398,
+      "downloads": 399,
       "cdnHits": 6
     },
     {
@@ -4142,7 +4141,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 128,
+      "downloads": 129,
       "cdnHits": 0
     },
     {
@@ -4575,7 +4574,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 572,
+      "downloads": 573,
       "cdnHits": 2
     },
     {
@@ -5058,7 +5057,7 @@
       ],
       "version": "1.2.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 525,
+      "downloads": 527,
       "cdnHits": 0
     },
     {
@@ -5237,7 +5236,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "v2Uavx0XwiijEC4hPMOw0bK74/WVv/kWAq5sDcVRIf1oXesMWEgY3d+N9rmI80pGIdi8oRfC+gNnm5GoqW5yCA==",
-    "signedAt": "2026-12-02T07:00:28.494Z"
+    "sig": "nZRH9Qh0DP+PQMxYCXmVRFAZcRXUNld0IuIqAqdo569jFg3pC920pzY6Fc1fJEFOkdrd5kC2R2OoIadm/srJCA==",
+    "signedAt": "2026-12-02T07:34:13.893Z"
   }
 }
