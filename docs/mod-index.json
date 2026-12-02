@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T11:01:37.167Z",
+  "publishedAt": "2026-12-02T11:30:16.602Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 460,
+      "downloads": 461,
       "cdnHits": 0
     },
     {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.1",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 9,
+      "downloads": 11,
       "cdnHits": 0
     },
     {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.3",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 8,
+      "downloads": 9,
       "cdnHits": 0
     },
     {
@@ -618,7 +618,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 946,
+      "downloads": 947,
       "cdnHits": 6
     },
     {
@@ -747,7 +747,7 @@
         "name": "keleha"
       },
       "category": "玩法",
-      "changelog": "使用了跳跃引擎MOD切换星系 导致雇佣小队跟随跃迁半天看不见的问题",
+      "changelog": "修复雇佣小队看不见武器攻击光束",
       "conflicts": [],
       "delisted": false,
       "description": "【衍生维护版：基于 xuenaimiao 的 evejs-faction-sim v0.5.2（原清单署名：指挥官）修改维护，非原作者发布；原作者声明见 NOTICE.md，继续适用】【仅限本机／内网使用，禁止用于公开或收费服务器】【整合版：一个 mod 装齐】NPC 势力模拟，把以前要分开装的几个合成了一个：势力模拟本体（像玩家一样的 NPC 势力：独立推演线程按事件推进势力数据 faction.sqlite，为每个势力建机器人账号、角色、公司和联盟，本机面板 127.0.0.1:26410，聊天命令 /faction） + 舰队模板（原 evejs-npc-fleet：整队生成 / 阵型 / 整队跃迁，/npcfleet） + 性能修复（原 evejs-perf-fix：空间帧循环 / 锁定扫描 / NPC 存储） + 舰长室 PoC（原 evejs-captains-quarters，/cq）。只装这一个就够了，不用再单独装那三个；如果你以前单独装过它们并且还启用着，整合版里自带的那份自动不加载，用你单独装的，不会冲突。只在内存中打补丁，不改任何文件；分项开关 EVEJS_MOD_FACTIONSIM=0、EVEJS_MOD_NPCFLEET=0、EVEJS_MOD_PERFFIX=0、EVEJS_MOD_CQ=0。首次启动数据库为空时自动按「开放宇宙」剧本开局，面板有「入门」页。",
@@ -756,7 +756,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.3/evejs-faction-sim-fork-1.0.3.zip"
+          "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.4/evejs-faction-sim-fork-1.0.4.zip"
         }
       ],
       "evejsVersions": [
@@ -791,8 +791,8 @@
       ],
       "repo": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork",
       "requiresRestart": true,
-      "sha256": "d9033e6d386ba1aa3143639c8bcc53358c7fac6b1d89ee225e4ca41841b50ece",
-      "sizeBytes": 13892066,
+      "sha256": "578aab139942b1adf39c59d0202e3576494becd402c66a16aa201c5ffbb677a9",
+      "sizeBytes": 13892385,
       "tags": [
         "NPC",
         "势力",
@@ -800,9 +800,9 @@
         "舰队",
         "性能"
       ],
-      "version": "1.0.3",
+      "version": "1.0.4",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 27,
+      "downloads": 28,
       "cdnHits": 0
     },
     {
@@ -1357,7 +1357,7 @@
       ],
       "version": "1.2.1",
       "source": "ZherryAbyss/evejs-mod-evejs-viewjitaorders",
-      "downloads": 4,
+      "downloads": 5,
       "cdnHits": 0
     },
     {
@@ -2292,7 +2292,7 @@
       ],
       "version": "1.9.1",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 246,
+      "downloads": 247,
       "cdnHits": 0
     },
     {
@@ -2690,7 +2690,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 373,
+      "downloads": 374,
       "cdnHits": 0
     },
     {
@@ -2938,7 +2938,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 456,
+      "downloads": 457,
       "cdnHits": 0
     },
     {
@@ -3462,7 +3462,7 @@
       ],
       "version": "0.1.3",
       "source": "xuenaimiao/evejs-mod-evejs-sc-station",
-      "downloads": 402,
+      "downloads": 403,
       "cdnHits": 0
     },
     {
@@ -3517,7 +3517,7 @@
       ],
       "version": "0.1.1",
       "source": "xuenaimiao/evejs-mod-evejs-sc-body",
-      "downloads": 135,
+      "downloads": 136,
       "cdnHits": 0
     },
     {
@@ -3608,7 +3608,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "xuenaimiao/evejs-mod-evejs-sc-ships-pack-rsi-crusader",
-      "downloads": 355,
+      "downloads": 358,
       "cdnHits": 0
     },
     {
@@ -3651,7 +3651,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "xuenaimiao/evejs-mod-evejs-sc-ships-pack-origin-drake-misc",
-      "downloads": 435,
+      "downloads": 438,
       "cdnHits": 0
     },
     {
@@ -3694,7 +3694,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "xuenaimiao/evejs-mod-evejs-sc-ships-pack-aegis-anvil",
-      "downloads": 325,
+      "downloads": 327,
       "cdnHits": 0
     },
     {
@@ -3878,7 +3878,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 322,
+      "downloads": 323,
       "cdnHits": 0
     },
     {
@@ -4233,7 +4233,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 450,
+      "downloads": 451,
       "cdnHits": 0
     },
     {
@@ -4458,7 +4458,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 445,
+      "downloads": 446,
       "cdnHits": 0
     },
     {
@@ -5236,7 +5236,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "lzyvlfYh9TE+nrOAmef0SNcgaDcrYgij4nQnCFaG7WD//PA7RDjMFEcswdpDJWYUAaR0FOVZxZ51ffGvQlklDQ==",
-    "signedAt": "2026-12-02T11:01:37.173Z"
+    "sig": "YorrGDr3qSs3xpPFOjjTDD8g6krr2EV+o0tjOTi0YHIt/GkUcYenVkIY20/6PZfHucsFJgiyYE/qnL775G6OAQ==",
+    "signedAt": "2026-12-02T11:30:16.608Z"
   }
 }
