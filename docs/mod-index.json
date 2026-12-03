@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-03T14:15:56.176Z",
+  "publishedAt": "2026-12-03T15:01:34.349Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.1",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 41,
+      "downloads": 42,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2286,
+      "downloads": 2289,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 1870,
+      "downloads": 1873,
       "cdnHits": 2679
     },
     {
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2592,
+      "downloads": 2594,
       "cdnHits": 3481
     },
     {
@@ -843,7 +843,7 @@
       ],
       "version": "1.0.5",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 181,
+      "downloads": 200,
       "cdnHits": 0
     },
     {
@@ -1259,7 +1259,7 @@
       "tags": [],
       "version": "0.7.2",
       "source": "huihuangdi/evejs-mod-npc-loot-rules-261028",
-      "downloads": 429,
+      "downloads": 432,
       "cdnHits": 0
     },
     {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.2",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 4,
+      "downloads": 5,
       "cdnHits": 0
     },
     {
@@ -1483,7 +1483,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "injusticemaster/evejs-mod-world-ark-91900",
-      "downloads": 399,
+      "downloads": 400,
       "cdnHits": 0
     },
     {
@@ -1677,7 +1677,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-agent-portraits",
-      "downloads": 251,
+      "downloads": 252,
       "cdnHits": 0
     },
     {
@@ -1727,7 +1727,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 582,
+      "downloads": 583,
       "cdnHits": 0
     },
     {
@@ -1801,7 +1801,7 @@
       ],
       "version": "1.3.7",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2329,
+      "downloads": 2383,
       "cdnHits": 6
     },
     {
@@ -1990,7 +1990,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 840,
+      "downloads": 841,
       "cdnHits": 0
     },
     {
@@ -2035,7 +2035,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 541,
+      "downloads": 542,
       "cdnHits": 6
     },
     {
@@ -2225,7 +2225,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 83,
+      "downloads": 84,
       "cdnHits": 0
     },
     {
@@ -2375,7 +2375,7 @@
       ],
       "version": "2.0.6",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 310,
+      "downloads": 321,
       "cdnHits": 0
     },
     {
@@ -2521,7 +2521,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 272,
+      "downloads": 274,
       "cdnHits": 0
     },
     {
@@ -2773,7 +2773,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 387,
+      "downloads": 388,
       "cdnHits": 0
     },
     {
@@ -3062,7 +3062,7 @@
       "tags": [],
       "version": "0.2.2",
       "source": "xuenaimiao/evejs-mod-evejs-perf-fix",
-      "downloads": 586,
+      "downloads": 587,
       "cdnHits": 0
     },
     {
@@ -3359,7 +3359,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 667,
+      "downloads": 669,
       "cdnHits": 12
     },
     {
@@ -3902,7 +3902,7 @@
       ],
       "version": "1.1.5",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 755,
+      "downloads": 762,
       "cdnHits": 6
     },
     {
@@ -4069,7 +4069,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 426,
+      "downloads": 427,
       "cdnHits": 6
     },
     {
@@ -4118,6 +4118,51 @@
       "version": "1.0.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
       "downloads": 182,
+      "cdnHits": 0
+    },
+    {
+      "author": {
+        "id": "au-mwz4y4jshbre",
+        "keyId": "68fdba8f057b",
+        "name": "AFFerry"
+      },
+      "category": "玩法",
+      "changelog": "",
+      "conflicts": [],
+      "delisted": false,
+      "description": "物品预估价改取吉他星系盘口：默认最低出售价，可用游戏内 /ep 命令切到最高收购价",
+      "displayName": "物品估价取吉他价格",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-estimatedprice/releases/download/v1.1.1/evejs-estimatedprice-1.1.1.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261126.x"
+      ],
+      "featured": false,
+      "highlights": [],
+      "history": [],
+      "id": "evejs-estimatedprice",
+      "publishedAt": "2026-12-03",
+      "readme": [
+        "把游戏里显示的**物品预估价格**从「官方 basePrice（固定不变的老数字）」改成\n**吉他星系（Jita, `30000142`）的实时盘口**：",
+        "| 档位 | 取什么 | 说明 |\n|---|---|---|\n| `ask`（**默认**） | 该物品在吉他的**最低出售价** | 你想买它，最低要花多少 |\n| `bid` | 该物品在吉他的**最高收购价** | 你卖给它，最多能拿多少 |",
+        "切换用游戏内命令 `/ep ask` / `/ep bid`。切完**重新登录客户端**即可看到新价格\n（原因见下面的「为什么必须重登」）。",
+        "---"
+      ],
+      "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-estimatedprice",
+      "requiresRestart": true,
+      "sha256": "664e5701c39f6ae7c33770b6190854cdef1db1c19f5f8c99122b82c19cfe50ee",
+      "sizeBytes": 75473,
+      "tags": [
+        "预估价格"
+      ],
+      "version": "1.1.1",
+      "source": "ZherryAbyss/evejs-mod-evejs-estimatedprice",
+      "downloads": 0,
       "cdnHits": 0
     },
     {
@@ -4225,7 +4270,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 167,
+      "downloads": 169,
       "cdnHits": 0
     },
     {
@@ -4265,7 +4310,7 @@
       "tags": [],
       "version": "1.6.0",
       "source": "Jasper377/evejs-mod-evejs-acspecialbattleship",
-      "downloads": 697,
+      "downloads": 698,
       "cdnHits": 0
     },
     {
@@ -4317,7 +4362,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 482,
+      "downloads": 486,
       "cdnHits": 0
     },
     {
@@ -4426,7 +4471,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 351,
+      "downloads": 352,
       "cdnHits": 0
     },
     {
@@ -5141,7 +5186,7 @@
       ],
       "version": "1.2.5",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 635,
+      "downloads": 637,
       "cdnHits": 0
     },
     {
@@ -5287,14 +5332,14 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 288,
+      "downloads": 290,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "b1gwzP4rL6FbzF8rsrPGR8JxhHTbGgrylwTuDBDBm/silfKB6ic6yzcYdPoqKdCXLbhfliVj/CITNNBZ4E6OCQ==",
-    "signedAt": "2026-12-03T14:15:56.183Z"
+    "sig": "Qipus2ekEbpauXyCr1a/i340a4avZhmueu/PltOS9AWD2xkZP7WrM3sP2yBPCDUah9Qvp1I/NHtI3EyPXd1DAg==",
+    "signedAt": "2026-12-03T15:01:34.356Z"
   }
 }
