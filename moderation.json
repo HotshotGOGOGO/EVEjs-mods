@@ -1,17 +1,5 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:30:55.759Z",
-  "entries": [
-    {
-      "target": "ffiijkbaby/evejs-mod-evejs-evejs-nf-crew",
-      "kind": "source",
-      "action": "delist",
-      "reason": {
-        "zh": "案例模板MOD不要网上传。整改后冲i性能上传。",
-        "en": "案例模板MOD不要网上传。整改后冲i性能上传。"
-      },
-      "at": "2026-11-01T07:09:12.205Z",
-      "by": "diguo520"
-    }
-  ]
+  "updatedAt": "2026-12-03T08:31:03.710Z",
+  "entries": []
 }
