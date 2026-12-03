@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-03T13:17:00.976Z",
+  "publishedAt": "2026-12-03T13:21:56.730Z",
   "mods": [
     {
       "author": {
@@ -1628,7 +1628,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 897,
+      "downloads": 899,
       "cdnHits": 0
     },
     {
@@ -1737,7 +1737,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "修服了故事线无法接的bug\n重新按wiki编成DED普通怪\n修复了boss被旧实例阻断的bug",
+      "changelog": "修复了一些已知bug\n重新编组了ded的普通怪以更适合难度梯队",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
@@ -1943,7 +1943,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 260,
+      "downloads": 261,
       "cdnHits": 0
     },
     {
@@ -2035,7 +2035,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 537,
+      "downloads": 538,
       "cdnHits": 6
     },
     {
@@ -2521,7 +2521,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 268,
+      "downloads": 269,
       "cdnHits": 0
     },
     {
@@ -3359,7 +3359,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 664,
+      "downloads": 666,
       "cdnHits": 12
     },
     {
@@ -3497,7 +3497,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 257,
+      "downloads": 259,
       "cdnHits": 0
     },
     {
@@ -3962,7 +3962,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 342,
+      "downloads": 343,
       "cdnHits": 0
     },
     {
@@ -4069,7 +4069,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 424,
+      "downloads": 425,
       "cdnHits": 6
     },
     {
@@ -5294,7 +5294,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "/U8l+YyL/OtK18HXPBBA36OcYst+m6zhRKs22II5iO3gd7LTyovTEsjxq7bCH1sGkkSAx9bsO/2pTnaz/gapDQ==",
-    "signedAt": "2026-12-03T13:17:00.982Z"
+    "sig": "3sJCUTP/J7eSsEOVKSqMdX+ASkRP+qRhAvhQgCO3bo66qOQ5bMtDkTP9s6L0allEHxi5TUqiq0v2N8ySYswLAQ==",
+    "signedAt": "2026-12-03T13:21:56.735Z"
   }
 }
