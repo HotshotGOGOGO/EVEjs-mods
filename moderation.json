@@ -1,18 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-01T07:09:12.205Z",
+  "updatedAt": "2026-12-03T08:30:55.759Z",
   "entries": [
-    {
-      "target": "exiell/evejs-mod-evejs-npc",
-      "kind": "source",
-      "action": "delist",
-      "reason": {
-        "zh": "用户反应MOD是坏的，重新整理后上传.",
-        "en": "用户反应MOD是坏的，重新整理后上传."
-      },
-      "at": "2026-10-17T14:59:58.883Z",
-      "by": "diguo520"
-    },
     {
       "target": "ffiijkbaby/evejs-mod-evejs-evejs-nf-crew",
       "kind": "source",
