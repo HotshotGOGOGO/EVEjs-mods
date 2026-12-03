@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-03T13:21:56.730Z",
+  "publishedAt": "2026-12-03T13:26:41.188Z",
   "mods": [
     {
       "author": {
@@ -1737,7 +1737,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "修复了一些已知bug\n重新编组了ded的普通怪以更适合难度梯队",
+      "changelog": "按难度梯队重新编组了怪群种类\n修复了已知bug",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
@@ -1749,7 +1749,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.6/mission-content-repair-1.3.6.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.7/mission-content-repair-1.3.7.zip"
         }
       ],
       "evejsVersions": [
@@ -1790,8 +1790,8 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
       "requiresRestart": true,
-      "sha256": "e97256399fe21b1487876e93cb3cf72e329135d0f03b430125ebbbcea33a31dc",
-      "sizeBytes": 10477718,
+      "sha256": "0b36933e1f180c5540652e495069a8388503998bbc15c0e5b8e355ff9d79f2bf",
+      "sizeBytes": 10479242,
       "tags": [
         "任务",
         "修复",
@@ -1799,9 +1799,9 @@
         "安全代理人",
         "史诗线"
       ],
-      "version": "1.3.6",
+      "version": "1.3.7",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2269,
+      "downloads": 2275,
       "cdnHits": 6
     },
     {
@@ -2375,7 +2375,7 @@
       ],
       "version": "2.0.6",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 303,
+      "downloads": 304,
       "cdnHits": 0
     },
     {
@@ -3902,7 +3902,7 @@
       ],
       "version": "1.1.5",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 727,
+      "downloads": 729,
       "cdnHits": 6
     },
     {
@@ -5294,7 +5294,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "3sJCUTP/J7eSsEOVKSqMdX+ASkRP+qRhAvhQgCO3bo66qOQ5bMtDkTP9s6L0allEHxi5TUqiq0v2N8ySYswLAQ==",
-    "signedAt": "2026-12-03T13:21:56.735Z"
+    "sig": "GADOsub8ZIZUjlBYQ1j9cKsSpN9c0gFBoZWiLzE2TAvOs3Y31+7D7eG7Yi5msffy/dPazY7H++DJ4rEOIlKnDw==",
+    "signedAt": "2026-12-03T13:26:41.194Z"
   }
 }
