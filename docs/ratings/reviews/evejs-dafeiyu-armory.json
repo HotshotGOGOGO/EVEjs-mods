@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796121783461,
+  "generatedAt": 1796203971948,
   "modId": "evejs-dafeiyu-armory",
   "reviews": [
     {
@@ -13,7 +13,12 @@
       "version": "1.8.3",
       "date": "2026-12-01",
       "body": "15453 和22893 这个两个在游戏里没有效果一个是无人机，一个是势力装备",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-02",
+        "body": "我看下",
+        "edited": false
+      }
     },
     {
       "id": "rv-1796032870996-2268",
@@ -42,6 +47,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "MU7rl51Thm1JSbcFWou3Divh4+uxvSgQWaYq6idW1DZKX/KjkdDxrQGKAMytOG516QGrJkiIfbTW0K4DLEScAA=="
+    "sig": "dVWiDcPpxJSZQPyQMQdJQ9AdR5Ql0Zjto+LVp/5/7i3gvgKneqt1orEzBT842QoPaAcYUCRa1/kX48anPiM7DA=="
   }
 }

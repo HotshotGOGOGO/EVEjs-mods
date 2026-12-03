@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796079642188,
+  "generatedAt": 1796232812443,
   "modId": "evejs-autolockfire",
   "reviews": [
     {
@@ -13,7 +13,12 @@
       "version": "1.1.10",
       "date": "2026-11-29",
       "body": "会锁友军打这是bug吗",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-02",
+        "body": "这个不是BUG。如果你开后期也需要锁友军",
+        "edited": false
+      }
     },
     {
       "id": "rv-1795835112162-16832",
@@ -25,7 +30,12 @@
       "version": "1.1.10",
       "date": "2026-11-28",
       "body": "好用快更新",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-02",
+        "body": "主打一个听劝",
+        "edited": true
+      }
     },
     {
       "id": "rv-1791294686763-23496",
@@ -62,6 +72,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "E324XkWOCyTcr5b0O8VvN/9Sog6oX27SRFCSWdxgBdv0bEwiuPXqj4ofHQPTcwbA7IUAokdUuYqw3+5zH9AFCg=="
+    "sig": "xEt1Xm7XK+liQ6+0Yf0z8Mgfi1Ki1m3mT45PwRapJF1saE6KbQmw3RL2fSt8LOIErb7dGdyo0jHsHbXYGoLPBQ=="
   }
 }

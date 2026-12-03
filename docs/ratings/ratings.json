@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796184035628,
+  "generatedAt": 1796224289309,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -452,10 +452,10 @@
     },
     "evejs-wa-kuang": {
       "stars": 1,
-      "comments": 3,
+      "comments": 4,
       "average": 5,
       "count": 1,
-      "withText": 3,
+      "withText": 4,
       "histogram": [
         0,
         0,
@@ -508,10 +508,10 @@
     },
     "mission-content-repair": {
       "stars": 9,
-      "comments": 7,
+      "comments": 8,
       "average": 5,
       "count": 9,
-      "withText": 7,
+      "withText": 8,
       "histogram": [
         0,
         0,
@@ -664,6 +664,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "6ouUwvNjodiBHav2nP8/BHy/preXqKHZUHgzB5Q8LZhSJC+X7Q47Cf7fEE/ZzQ7FV3FxDAW20lE10sNKVJe9AA=="
+    "sig": "Z52gCn5Dqg3t6vQVePvls0pP+BXVsrx59I8Fgq7VZumkfyIJty0u7YUB9NMqmBRsc5+hpzy0WL7+XcEqjbkSCw=="
   }
 }

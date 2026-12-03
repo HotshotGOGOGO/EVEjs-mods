@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796109388810,
+  "generatedAt": 1796212891286,
   "modId": "mission-content-repair",
   "reviews": [
+    {
+      "id": "rv-1796212594837-20568",
+      "keyId": "f893adb859ac",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.3.4",
+      "date": "2026-12-02",
+      "body": "3级任务截击破坏者 最后一层 没有刷掉任务品40x被没收的病原体 （20 m²) 的任务怪 找到了 任务品刷都了第一层怪死亡后",
+      "edited": true
+    },
     {
       "id": "rv-1796109387465-3908",
       "keyId": "635a63476311",
@@ -125,6 +137,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "TVg2w0WCIDb0Zy2yTHhIMdWMiyQbAy3r+mrXk0bIiJNt7nSY3orvr7YoTn/+Gf+QDt6+aXOyuMUTkLNpHkIRBw=="
+    "sig": "opxqtY5P4LR2lNOehY/CWeM+Vawtu4Vvd4jgVlDt5TmH3NH8iaBNurxD/8fRiPXducK+QVJglglp1YIbozwjAQ=="
   }
 }

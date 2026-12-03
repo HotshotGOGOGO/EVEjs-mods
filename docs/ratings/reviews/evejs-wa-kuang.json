@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796184004563,
+  "generatedAt": 1796224289309,
   "modId": "evejs-wa-kuang",
   "reviews": [
     {
@@ -13,6 +13,18 @@
       "version": "1.5.64",
       "date": "2026-12-02",
       "body": "不会挖月矿呢",
+      "edited": false
+    },
+    {
+      "id": "rv-1796224290381-42184",
+      "keyId": "8596438f3c87",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.5.64",
+      "date": "2026-12-02",
+      "body": "好像不会挖月矿",
       "edited": false
     },
     {
@@ -49,6 +61,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "BKMh7PeecSnT4oHLpLSlOWVE/ndaldWHVF5fPgrlzbsmnGow2WsW/AFPDOgoXfu6pQ2uscgUpCBW5PJ9+BvMCQ=="
+    "sig": "C9x/aoq6xPN/Icch7jbMo5h9FD7oDYpah0uOL9AJLHGPrRXlFV5lBrbnFrt21cYAumyc/KeO3lGHZXcsE/ryAA=="
   }
 }
