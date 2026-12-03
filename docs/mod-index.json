@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-03T07:54:24.576Z",
+  "publishedAt": "2026-12-03T08:11:35.189Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.1",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 35,
+      "downloads": 36,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2259,
+      "downloads": 2260,
       "cdnHits": 0
     },
     {
@@ -1658,19 +1658,19 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "适配了261130服务端\nDED精修完成\nmod瘦身，取消了对1115以前服务端的支持",
+      "changelog": "任务进行了全量排查补充修复",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
       ],
       "delisted": false,
       "description": "对职业代理人任务，安全代理人任务，史诗线，故事线进行全面精修，目前为试行版",
-      "displayName": "任务精细修复",
+      "displayName": "任务及DED死亡空间修复",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.5/mission-content-repair-1.3.5.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.6/mission-content-repair-1.3.6.zip"
         }
       ],
       "evejsVersions": [
@@ -1696,7 +1696,7 @@
       ],
       "history": [],
       "id": "mission-content-repair",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "readme": [
         "职业代理人按任务描述修复，任务目标、敌人、场景和奖励能够正常对应；执法者与 AIR 职业计划已补齐。",
         "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
@@ -1711,8 +1711,8 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
       "requiresRestart": true,
-      "sha256": "dd4db3100c1ad153c43a1e3473a9707fe171433ddac847e73491c6c55a16791d",
-      "sizeBytes": 9475924,
+      "sha256": "e97256399fe21b1487876e93cb3cf72e329135d0f03b430125ebbbcea33a31dc",
+      "sizeBytes": 10477718,
       "tags": [
         "任务",
         "修复",
@@ -1720,9 +1720,9 @@
         "安全代理人",
         "史诗线"
       ],
-      "version": "1.3.5",
+      "version": "1.3.6",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2145,
+      "downloads": 2147,
       "cdnHits": 6
     },
     {
@@ -1911,7 +1911,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 839,
+      "downloads": 840,
       "cdnHits": 0
     },
     {
@@ -2443,7 +2443,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 262,
+      "downloads": 263,
       "cdnHits": 0
     },
     {
@@ -3037,7 +3037,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 843,
+      "downloads": 844,
       "cdnHits": 0
     },
     {
@@ -3086,7 +3086,7 @@
       ],
       "version": "0.2.3",
       "source": "huihuangdi/evejs-mod-evejs-dps-meter",
-      "downloads": 83,
+      "downloads": 84,
       "cdnHits": 0
     },
     {
@@ -3760,7 +3760,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "适配了261130.2服务端\n修正了掉落",
+      "changelog": "",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -3772,7 +3772,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.3/better-loot-1.1.3.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.4/better-loot-1.1.4.zip"
         }
       ],
       "evejsVersions": [
@@ -3799,7 +3799,7 @@
       ],
       "history": [],
       "id": "better-loot",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "readme": [
         "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
         "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -3815,16 +3815,16 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "48cc2d4cb910fc4639913c96c96b0d6d6302d702364fe4e1f1b2759e72a9bdb9",
-      "sizeBytes": 472833,
+      "sha256": "52af3f452b6f718852d4864987ca9559a2cc97134e62ccf372a48f84d728ec96",
+      "sizeBytes": 472830,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.3",
+      "version": "1.1.4",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 676,
+      "downloads": 678,
       "cdnHits": 6
     },
     {
@@ -4147,7 +4147,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 157,
+      "downloads": 158,
       "cdnHits": 0
     },
     {
@@ -4348,7 +4348,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 346,
+      "downloads": 347,
       "cdnHits": 0
     },
     {
@@ -4782,7 +4782,7 @@
       ],
       "version": "1.0.16",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 112,
+      "downloads": 113,
       "cdnHits": 0
     },
     {
@@ -5063,7 +5063,7 @@
       ],
       "version": "1.2.5",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 602,
+      "downloads": 603,
       "cdnHits": 0
     },
     {
@@ -5209,7 +5209,7 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 273,
+      "downloads": 274,
       "cdnHits": 0
     }
   ],
@@ -5242,7 +5242,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "VW13bGaz9oHUHr5Ipb4BMgRhCqSpsOn2VuNiDYyKGn5twazdCMl5B/cf8Z0IqI1fLJ6UBfdwXBeO6DPIHgVzAA==",
-    "signedAt": "2026-12-03T07:54:24.581Z"
+    "sig": "xs4WnqCxA0Xaf1odZxQX/NCD8uFiGF1OibZscvTsazWD7D4W/F+N+EAYc31+p/OEj3FtuuGqs367NeF4PeyGCw==",
+    "signedAt": "2026-12-03T08:11:35.197Z"
   }
 }
