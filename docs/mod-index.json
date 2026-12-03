@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-03T07:49:24.498Z",
+  "publishedAt": "2026-12-03T07:54:24.576Z",
   "mods": [
     {
       "author": {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2258,
+      "downloads": 2259,
       "cdnHits": 0
     },
     {
@@ -5242,7 +5242,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "GQEet+QI1nz5i0kX/pcYN/46yzu9mTAywZaqlQCAcL8YxzWdkjp3LjOESUY48sX0T3dAFhEjFgedBvKpZdpWBQ==",
-    "signedAt": "2026-12-03T07:49:24.507Z"
+    "sig": "VW13bGaz9oHUHr5Ipb4BMgRhCqSpsOn2VuNiDYyKGn5twazdCMl5B/cf8Z0IqI1fLJ6UBfdwXBeO6DPIHgVzAA==",
+    "signedAt": "2026-12-03T07:54:24.581Z"
   }
 }
