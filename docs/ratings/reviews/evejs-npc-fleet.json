@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1791956459891,
+  "generatedAt": 1796286943798,
   "modId": "evejs-npc-fleet",
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "rv-1796286943342-22684",
+      "keyId": "4dc2a450ce0a",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "0.2.0",
+      "date": "2026-12-03",
+      "body": "咋不更新了",
+      "edited": false
+    }
+  ],
   "stars": {
     "count": 1,
     "keys": [
@@ -12,6 +25,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "L+8MuvaPm/W3IdZKhufj7U6gZiWdC5XncFaD7VJqSVaonYMFKxwx2J+B8kgPrjenmR+j7Qft6gauioT+fvFjAg=="
+    "sig": "Wz9so0QIy4OslZPvQa0cz6XAsXoZZYdXjtEQDtyf6K9RYPQUUHE0HYEGzMpr7fE8AT6KaJ4LNfcwRwhPCVAuBg=="
   }
 }

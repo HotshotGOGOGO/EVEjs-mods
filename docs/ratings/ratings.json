@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796224289309,
+  "generatedAt": 1796360765420,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -143,17 +143,17 @@
       ]
     },
     "evejs-autolockfire-cn": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-automining": {
@@ -171,17 +171,17 @@
       ]
     },
     "evejs-courier-ai": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-da-fei-yu-zhu-quan-bu-shu": {
@@ -227,17 +227,17 @@
       ]
     },
     "evejs-faction-sim": {
-      "stars": 7,
+      "stars": 8,
       "comments": 6,
       "average": 5,
-      "count": 7,
+      "count": 8,
       "withText": 6,
       "histogram": [
         0,
         0,
         0,
         0,
-        7
+        8
       ]
     },
     "evejs-hyperion-ship": {
@@ -354,10 +354,10 @@
     },
     "evejs-npc-fleet": {
       "stars": 1,
-      "comments": 0,
+      "comments": 1,
       "average": 5,
       "count": 1,
-      "withText": 0,
+      "withText": 1,
       "histogram": [
         0,
         0,
@@ -381,17 +381,17 @@
       ]
     },
     "evejs-shi-chang-jia-ge-xin-xi-tong-bu": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-ship-collision-fix": {
@@ -507,17 +507,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 9,
+      "stars": 12,
       "comments": 8,
       "average": 5,
-      "count": 9,
+      "count": 12,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        9
+        12
       ]
     },
     "mobile-tractor-enhancement": {
@@ -664,6 +664,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Z52gCn5Dqg3t6vQVePvls0pP+BXVsrx59I8Fgq7VZumkfyIJty0u7YUB9NMqmBRsc5+hpzy0WL7+XcEqjbkSCw=="
+    "sig": "Ch4i8t1SGBd2qR+4ShuxuAHpf6JwFfvvdaRsm29dS39k+V3KCR/2TDqzMy2iJjLjp9VBa420NQbifBLmzRmiDA=="
   }
 }
