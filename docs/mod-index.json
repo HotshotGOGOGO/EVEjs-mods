@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-04T10:51:57.233Z",
+  "publishedAt": "2026-12-04T11:44:16.728Z",
   "mods": [
     {
       "author": {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 1908,
+      "downloads": 1913,
       "cdnHits": 2716
     },
     {
@@ -680,7 +680,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.5.0/evejs-mymodifier-1.5.0.zip"
+          "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.1/evejs-mymodifier-1.6.1.zip"
         }
       ],
       "evejsVersions": [
@@ -690,19 +690,19 @@
       "highlights": [],
       "history": [],
       "id": "evejs-mymodifier",
-      "publishedAt": "2026-12-03",
+      "publishedAt": "2026-12-04",
       "readme": [
         "> **一句话**：在 `changes.txt` 里写「改哪个东西、改哪个属性、改成多少」，\n> 双击一个 bat 就生效；不满意双击另一个 bat 就还原。\n>\n> 这是**工具模组** —— 装上它本身不会改任何游戏内容，只有你填了表格才会改。",
         "---"
       ],
       "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier",
       "requiresRestart": true,
-      "sha256": "ae221be896e74749c7a775745a1873ce0845b6c03651e6323ceb46d600601f79",
-      "sizeBytes": 129268,
+      "sha256": "5f2141b682c41c2ec083c6b0b805e6db1bc948933f381c61a15cbfc2ba54bcbe",
+      "sizeBytes": 143786,
       "tags": [
         "修改器"
       ],
-      "version": "1.5.0",
+      "version": "1.6.1",
       "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
       "downloads": 14,
       "cdnHits": 0
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2605,
+      "downloads": 2607,
       "cdnHits": 3434
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.0.7",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 302,
+      "downloads": 317,
       "cdnHits": 0
     },
     {
@@ -1027,7 +1027,7 @@
       "tags": [],
       "version": "1.2.2",
       "source": "huihuangdi/evejs-mod-npc-bounty-tuning",
-      "downloads": 260,
+      "downloads": 261,
       "cdnHits": 0
     },
     {
@@ -1624,7 +1624,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 926,
+      "downloads": 927,
       "cdnHits": 0
     },
     {
@@ -1796,7 +1796,7 @@
       ],
       "version": "1.3.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2558,
+      "downloads": 2595,
       "cdnHits": 6
     },
     {
@@ -1847,7 +1847,7 @@
       ],
       "version": "1.0.4",
       "source": "starcraft110/evejs-mod-evejs-hyperion-ship",
-      "downloads": 482,
+      "downloads": 484,
       "cdnHits": 0
     },
     {
@@ -1984,7 +1984,7 @@
       ],
       "version": "0.1.4",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 19,
+      "downloads": 20,
       "cdnHits": 0
     },
     {
@@ -2515,7 +2515,7 @@
       ],
       "version": "1.1.0",
       "source": "kokoandqiong/evejs-mod-evejs-slimitem-name-wstring",
-      "downloads": 230,
+      "downloads": 231,
       "cdnHits": 0
     },
     {
@@ -2562,7 +2562,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 291,
+      "downloads": 292,
       "cdnHits": 0
     },
     {
@@ -3012,7 +3012,7 @@
       ],
       "version": "1.1.1",
       "source": "GH301/evejs-mod-evejs-anomaly-rewards",
-      "downloads": 290,
+      "downloads": 291,
       "cdnHits": 0
     },
     {
@@ -3156,7 +3156,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 872,
+      "downloads": 873,
       "cdnHits": 0
     },
     {
@@ -3400,7 +3400,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 687,
+      "downloads": 688,
       "cdnHits": 12
     },
     {
@@ -3943,7 +3943,7 @@
       ],
       "version": "1.1.6",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 825,
+      "downloads": 837,
       "cdnHits": 6
     },
     {
@@ -4265,7 +4265,7 @@
       "changelog": "",
       "conflicts": [],
       "delisted": false,
-      "description": "强化所有移动牵引装置（group 1250）：同时牵引 10 个残骸/货柜，最大牵引速度 25 km/s，货仓容量 10,000,000 m³，最佳射程与锁定范围上限 +100 km，目标锁定数上限加成 +9；残骸战利品收完后以 100% 成功率自动打捞；拾取与打捞产出数量 ×10。右键太空中的牵引装置选择「回收至货柜舱」时，货仓物品直接转入合同托管，由虚拟角色「移动式牵引装置货物回收AI」签发并自动接受物品交换合同，物品交付到角色基地空间站/堡垒，合同价格为 0 ISK（免费回收）；大货仓回收自动拆分为多份合同并逐批交付，同一装置重复点击只处理一次；合同创建后发送指派通知，成功与失败都会发送详细游戏内邮件。",
+      "description": "强化所有移动牵引装置（group 1250）：同时牵引 10 个残骸/货柜，最大牵引速度 25 km/s，货仓容量 10,000,000 m³，最佳射程与锁定范围上限 +100 km，目标锁定数上限加成 +9；残骸战利品收完后以 100% 成功率自动打捞；玩家放置的牵引装置拾取与打捞产出数量 ×10。玩家放置的牵引装置右键选择「回收至货柜舱」时，货仓物品直接转入合同托管，由虚拟角色「移动式牵引装置货物回收AI」签发并自动接受物品交换合同，物品交付到角色基地空间站/堡垒，合同价格为 0 ISK（免费回收）；非玩家放置的装置保持原版回收。大货仓回收自动拆分为多份合同并逐批交付，同一装置重复点击只处理一次；合同创建后发送指派通知，成功与失败都会发送详细游戏内邮件。",
       "displayName": "牵引装置增强",
       "downloadUrls": [
         {
@@ -4287,15 +4287,15 @@
         "**最佳射程 +100 km**：属性 54（最佳射程，也是最大牵引距离）与属性 76（锁定范围上限）各 +100 km；标准装置 125 km → 225 km，财团装置 200 km → 300 km。",
         "**目标锁定数上限加成 +9**：属性 192 由 1 提升到 10。",
         "**自动打捞 100%**：残骸被拉进货舱范围、战利品收完后立刻打捞，成功率 100%，且不会空手而归（至少产出一种材料）。",
-        "**拾取倍率 ×10**：残骸里的每件战利品移入牵引装置时额外补发 9 份（合计 ×10）。",
-        "**打捞倍率 ×10**：打捞产出的材料数量 ×10。",
-        "**回收至货柜舱（AI 合同 + 基地交付）**：右键太空中的牵引装置选择「回收至货柜舱」时，货仓物品直接进入合同托管，随后由虚拟角色「移动式牵引装置货物回收AI」签发物品交换合同并自动接受，物品交付到角色的基地空间站/堡垒机库；合同价格为 0 ISK（免费回收），不要求角色加入军团。合同标题为「移动式牵引装置货物回收」，描述为「发布者：移动式牵引装置货物回收AI」。"
+        "**拾取倍率 ×10（仅玩家放置）**：玩家角色部署的牵引装置，残骸里的每件战利品移入时额外补发 9 份（合计 ×10）；无玩家部署者或部署者不是玩家账号的装置保持原版 ×1。",
+        "**打捞倍率 ×10（仅玩家放置）**：玩家角色部署的牵引装置，打捞产出的材料数量 ×10；其它装置保持原版产出。",
+        "**回收至货柜舱（AI 合同 + 基地交付，仅玩家放置）**：玩家角色放置的牵引装置，右键选择「回收至货柜舱」时，货仓物品直接进入合同托管，随后由虚拟角色「移动式牵引装置货物回收AI」签发物品交换合同并自动接受，物品交付到角色的基地空间站/堡垒机库；合同价格为 0 ISK（免费回收），不要求角色加入军团。非玩家放置的装置仍按原版回收：内容物弹出为太空货柜，不创建合同。合同标题为「移动式牵引装置货物回收」，描述为「发布者：移动式牵引装置货物回收AI」。"
       ],
       "history": [],
       "id": "evejs-mobile-tractor-enhancement",
       "publishedAt": "2026-12-01",
       "readme": [
-        "1. 启用模组（`loader.js` 存在即启用），重启游戏服务端。\n2. 部署任意移动牵引装置即可生效；已经部署的装置会在下一轮牵引周期自动使用新的射程、速度与容量。\n3. 客户端物品信息窗口会同步显示新属性，不需要改客户端文件（容量显示为尽力同步，个别客户端版本可能仍显示旧值）。\n4. 货仓容量为 10,000,000 m³；×10 拾取仍受该容量限制，装不下的部分会留在残骸里，下一轮继续。\n5. 回收至货柜舱只需设置有效的基地空间站或堡垒结构；合同由虚拟角色「移动式牵引装置货物回收AI」创建，合同价格为 0 ISK，不扣任何费用，也不要求加入军团。\n6. 同一装置回收期间再次点击只会收到“正在回收”提示，不会重复处理。"
+        "1. 启用模组（`loader.js` 存在即启用），重启游戏服务端。\n2. 部署任意移动牵引装置即可生效；已经部署的装置会在下一轮牵引周期自动使用新的射程、速度与容量。\n3. 客户端物品信息窗口会同步显示新属性，不需要改客户端文件（容量显示为尽力同步，个别客户端版本可能仍显示旧值）。\n4. 货仓容量为 10,000,000 m³；×10 拾取仍受该容量限制，装不下的部分会留在残骸里，下一轮继续。\n5. 回收至货柜舱的合同交付仅对玩家角色放置的牵引装置生效；需设置有效的基地空间站或堡垒结构。非玩家放置的装置右键回收仍走原版：内容物弹出为太空货柜，装置本身收回货柜舱，不创建合同。\n6. 同一装置回收期间再次点击只会收到“正在回收”提示，不会重复处理。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
       "requiresRestart": true,
@@ -4311,7 +4311,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 189,
+      "downloads": 190,
       "cdnHits": 0
     },
     {
@@ -4512,7 +4512,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 373,
+      "downloads": 374,
       "cdnHits": 0
     },
     {
@@ -4628,7 +4628,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 491,
+      "downloads": 492,
       "cdnHits": 0
     },
     {
@@ -4946,7 +4946,7 @@
       ],
       "version": "1.0.16",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 141,
+      "downloads": 142,
       "cdnHits": 0
     },
     {
@@ -5000,7 +5000,7 @@
       ],
       "version": "1.1.0",
       "source": "lxm970112-hub/evejs-mod-evejs-wormhole-anomaly-repair-261028",
-      "downloads": 237,
+      "downloads": 238,
       "cdnHits": 0
     },
     {
@@ -5227,7 +5227,7 @@
       ],
       "version": "1.2.9",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 687,
+      "downloads": 691,
       "cdnHits": 0
     },
     {
@@ -5373,14 +5373,14 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 306,
+      "downloads": 307,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "uNBcaNvFYGTmnM556InyScrlPAzPYH0w5damC5g8lPWSa+0yRkW2OyiKB+8bh1MXuum5jvQPJmfLhtGEeQCIBQ==",
-    "signedAt": "2026-12-04T10:51:57.238Z"
+    "sig": "GDfBIy05JQ+fYM36FUfsVve7JV/6xnj3bmL78b8gkN1ozDR7hNMFlJHJX2iXuwmr/i0MB16VJz4Rrojt9RzyBg==",
+    "signedAt": "2026-12-04T11:44:16.733Z"
   }
 }
