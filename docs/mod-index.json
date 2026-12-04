@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-04T11:44:16.728Z",
+  "publishedAt": "2026-12-04T11:46:10.982Z",
   "mods": [
     {
       "author": {
@@ -929,7 +929,7 @@
       "tags": [],
       "version": "0.6.0",
       "source": "Jasper377/evejs-mod-evejs-npc-console",
-      "downloads": 328,
+      "downloads": 329,
       "cdnHits": 0
     },
     {
@@ -4271,7 +4271,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.8.0/evejs-mobile-tractor-enhancement-1.8.0.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.8.3/evejs-mobile-tractor-enhancement-1.8.3.zip"
         }
       ],
       "evejsVersions": [
@@ -4293,14 +4293,14 @@
       ],
       "history": [],
       "id": "evejs-mobile-tractor-enhancement",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-04",
       "readme": [
         "1. 启用模组（`loader.js` 存在即启用），重启游戏服务端。\n2. 部署任意移动牵引装置即可生效；已经部署的装置会在下一轮牵引周期自动使用新的射程、速度与容量。\n3. 客户端物品信息窗口会同步显示新属性，不需要改客户端文件（容量显示为尽力同步，个别客户端版本可能仍显示旧值）。\n4. 货仓容量为 10,000,000 m³；×10 拾取仍受该容量限制，装不下的部分会留在残骸里，下一轮继续。\n5. 回收至货柜舱的合同交付仅对玩家角色放置的牵引装置生效；需设置有效的基地空间站或堡垒结构。非玩家放置的装置右键回收仍走原版：内容物弹出为太空货柜，装置本身收回货柜舱，不创建合同。\n6. 同一装置回收期间再次点击只会收到“正在回收”提示，不会重复处理。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
       "requiresRestart": true,
-      "sha256": "67b3ad650210c904e5dc06b16008e03869dd5858f53c425c2fb4abb118cedcf4",
-      "sizeBytes": 59863,
+      "sha256": "7528bcfd4c7303159d4a3c6ca8bda5a7c80d7ff7de6eae7aa3a71aae6fd35851",
+      "sizeBytes": 61052,
       "tags": [
         "牵引",
         "打捞",
@@ -4309,7 +4309,7 @@
         "回收",
         "合同"
       ],
-      "version": "1.8.0",
+      "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
       "downloads": 190,
       "cdnHits": 0
@@ -5380,7 +5380,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "GDfBIy05JQ+fYM36FUfsVve7JV/6xnj3bmL78b8gkN1ozDR7hNMFlJHJX2iXuwmr/i0MB16VJz4Rrojt9RzyBg==",
-    "signedAt": "2026-12-04T11:44:16.733Z"
+    "sig": "dZHwFEuGhIWrcGoyBZuYgp/Iu9UibX7ZQccA4RCCqH+1tnKh60mMWK0+4GQeVndyvZeXnX2iMWdnUFnWzAwRBw==",
+    "signedAt": "2026-12-04T11:46:10.990Z"
   }
 }
