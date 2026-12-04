@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-04T10:16:14.687Z",
+  "publishedAt": "2026-12-04T10:28:39.334Z",
   "mods": [
     {
       "author": {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2336,
+      "downloads": 2337,
       "cdnHits": 0
     },
     {
@@ -843,7 +843,7 @@
       ],
       "version": "1.0.6",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 301,
+      "downloads": 302,
       "cdnHits": 0
     },
     {
@@ -1737,7 +1737,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "",
+      "changelog": "修正了bug",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
@@ -1749,7 +1749,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.7/mission-content-repair-1.3.7.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.8/mission-content-repair-1.3.8.zip"
         }
       ],
       "evejsVersions": [
@@ -1775,7 +1775,7 @@
       ],
       "history": [],
       "id": "mission-content-repair",
-      "publishedAt": "2026-12-03",
+      "publishedAt": "2026-12-04",
       "readme": [
         "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
         "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
@@ -1789,8 +1789,8 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
       "requiresRestart": true,
-      "sha256": "0b36933e1f180c5540652e495069a8388503998bbc15c0e5b8e355ff9d79f2bf",
-      "sizeBytes": 10479242,
+      "sha256": "7ab31600596dd76f419c9c3397232c93bcc5fba26532de43a5542e4e5b475370",
+      "sizeBytes": 7308705,
       "tags": [
         "任务",
         "修复",
@@ -1798,9 +1798,9 @@
         "安全代理人",
         "史诗线"
       ],
-      "version": "1.3.7",
+      "version": "1.3.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2551,
+      "downloads": 2554,
       "cdnHits": 6
     },
     {
@@ -2080,7 +2080,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 556,
+      "downloads": 557,
       "cdnHits": 6
     },
     {
@@ -2420,7 +2420,7 @@
       ],
       "version": "2.0.6",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 346,
+      "downloads": 348,
       "cdnHits": 0
     },
     {
@@ -5384,7 +5384,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "B80+wWT+m2zTLdOvaClXt3/NSngGsuigvBBWlzj7PRCrn95fHPs57QbFRS8IHwtAop1jon4K7zTuLc98jFIaBw==",
-    "signedAt": "2026-12-04T10:16:14.693Z"
+    "sig": "e88qqWwkh87EZdONUujLmpR7b8lGZwKqeUr4+zxg3Ti5/JPmV3Ev/xdIRTR5lsy7tsBBmH1kRTgLXZhC2HvTAA==",
+    "signedAt": "2026-12-04T10:28:39.341Z"
   }
 }
