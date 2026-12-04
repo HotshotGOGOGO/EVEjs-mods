@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-04T09:25:24.171Z",
+  "publishedAt": "2026-12-04T10:16:14.687Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 468,
+      "downloads": 469,
       "cdnHits": 0
     },
     {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.1",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 48,
+      "downloads": 49,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2331,
+      "downloads": 2336,
       "cdnHits": 0
     },
     {
@@ -567,7 +567,7 @@
       "tags": [],
       "version": "0.2.7",
       "source": "MateralCMX/evejs-mod-ship-blueprints",
-      "downloads": 501,
+      "downloads": 502,
       "cdnHits": 6
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 996,
+      "downloads": 998,
       "cdnHits": 6
     },
     {
@@ -661,7 +661,7 @@
       ],
       "version": "1.0.0",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 195,
+      "downloads": 196,
       "cdnHits": 0
     },
     {
@@ -704,7 +704,7 @@
       ],
       "version": "1.5.0",
       "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
-      "downloads": 13,
+      "downloads": 14,
       "cdnHits": 0
     },
     {
@@ -843,7 +843,7 @@
       ],
       "version": "1.0.6",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 298,
+      "downloads": 301,
       "cdnHits": 0
     },
     {
@@ -1031,7 +1031,7 @@
       "tags": [],
       "version": "1.2.2",
       "source": "huihuangdi/evejs-mod-npc-bounty-tuning",
-      "downloads": 259,
+      "downloads": 260,
       "cdnHits": 0
     },
     {
@@ -1076,7 +1076,7 @@
       "tags": [],
       "version": "0.2.3",
       "source": "MateralCMX/evejs-mod-npc-extension-core",
-      "downloads": 297,
+      "downloads": 298,
       "cdnHits": 0
     },
     {
@@ -1217,7 +1217,7 @@
       "tags": [],
       "version": "0.1.7",
       "source": "MateralCMX/evejs-mod-npc-loot-rules",
-      "downloads": 514,
+      "downloads": 515,
       "cdnHits": 0
     },
     {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 25,
+      "downloads": 27,
       "cdnHits": 0
     },
     {
@@ -1576,7 +1576,7 @@
       ],
       "version": "1.0.0",
       "source": "kokoandqiong/evejs-mod-evejs-sov-workforce-fix",
-      "downloads": 184,
+      "downloads": 185,
       "cdnHits": 0
     },
     {
@@ -1628,7 +1628,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 923,
+      "downloads": 926,
       "cdnHits": 0
     },
     {
@@ -1737,13 +1737,13 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "按难度梯队重新编组了怪群种类\n修复了已知bug",
+      "changelog": "",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
       ],
       "delisted": false,
-      "description": "对职业代理人任务，安全代理人任务，史诗线，故事线进行全面精修，目前为试行版",
+      "description": "对安全代理人任务，史诗线，故事线，DED死亡空间进行全面精修",
       "displayName": "任务及DED死亡空间修复",
       "downloadUrls": [
         {
@@ -1777,7 +1777,6 @@
       "id": "mission-content-repair",
       "publishedAt": "2026-12-03",
       "readme": [
-        "职业代理人按任务描述修复，任务目标、敌人、场景和奖励能够正常对应；执法者与 AIR 职业计划已补齐。",
         "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
         "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
         "燃烧者任务可正常刷出和完成，19 类燃烧者按任务数据中的真实势力、舰型和归属修正，避免套错势力或掉落。",
@@ -1801,7 +1800,7 @@
       ],
       "version": "1.3.7",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 2548,
+      "downloads": 2551,
       "cdnHits": 6
     },
     {
@@ -1852,7 +1851,7 @@
       ],
       "version": "1.0.4",
       "source": "starcraft110/evejs-mod-evejs-hyperion-ship",
-      "downloads": 481,
+      "downloads": 482,
       "cdnHits": 0
     },
     {
@@ -1943,7 +1942,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 280,
+      "downloads": 281,
       "cdnHits": 0
     },
     {
@@ -1989,7 +1988,7 @@
       ],
       "version": "0.1.4",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 18,
+      "downloads": 19,
       "cdnHits": 0
     },
     {
@@ -2081,7 +2080,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 554,
+      "downloads": 556,
       "cdnHits": 6
     },
     {
@@ -2421,7 +2420,7 @@
       ],
       "version": "2.0.6",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 343,
+      "downloads": 346,
       "cdnHits": 0
     },
     {
@@ -2567,7 +2566,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 289,
+      "downloads": 291,
       "cdnHits": 0
     },
     {
@@ -2717,7 +2716,7 @@
       ],
       "version": "5.2.1",
       "source": "JonnyTC/evejs-mod-evejs-colossus-capital-fit",
-      "downloads": 245,
+      "downloads": 246,
       "cdnHits": 0
     },
     {
@@ -3067,7 +3066,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 502,
+      "downloads": 503,
       "cdnHits": 0
     },
     {
@@ -3312,7 +3311,7 @@
       ],
       "version": "1.5.64",
       "source": "lxm970112-hub/evejs-mod-evejs-wa-kuang",
-      "downloads": 512,
+      "downloads": 513,
       "cdnHits": 2
     },
     {
@@ -3543,7 +3542,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 271,
+      "downloads": 272,
       "cdnHits": 0
     },
     {
@@ -3884,7 +3883,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "修复了一些掉落",
+      "changelog": "",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -3896,7 +3895,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.5/better-loot-1.1.5.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.6/better-loot-1.1.6.zip"
         }
       ],
       "evejsVersions": [
@@ -3923,7 +3922,7 @@
       ],
       "history": [],
       "id": "better-loot",
-      "publishedAt": "2026-12-03",
+      "publishedAt": "2026-12-04",
       "readme": [
         "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
         "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -3939,14 +3938,14 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "fcea47dc72f0daa1d3a5642ac9055e904ff6a1ce76dd5c5c488e77ba41bc4f6c",
-      "sizeBytes": 472831,
+      "sha256": "b4a1f21e77bbfa0ac8a8ef533375d04fd4cedfd822240afc316bc8f3fb2b0ebb",
+      "sizeBytes": 476292,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.5",
+      "version": "1.1.6",
       "source": "jealous123456789/evejs-mod-better-loot",
       "downloads": 817,
       "cdnHits": 6
@@ -4008,7 +4007,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 364,
+      "downloads": 366,
       "cdnHits": 0
     },
     {
@@ -4257,7 +4256,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-mobile-tractor-enhancement",
-      "downloads": 721,
+      "downloads": 722,
       "cdnHits": 0
     },
     {
@@ -4316,7 +4315,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 188,
+      "downloads": 189,
       "cdnHits": 0
     },
     {
@@ -4408,7 +4407,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 500,
+      "downloads": 502,
       "cdnHits": 0
     },
     {
@@ -4517,7 +4516,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 371,
+      "downloads": 373,
       "cdnHits": 0
     },
     {
@@ -4749,7 +4748,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 627,
+      "downloads": 630,
       "cdnHits": 2
     },
     {
@@ -4951,7 +4950,7 @@
       ],
       "version": "1.0.16",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 139,
+      "downloads": 141,
       "cdnHits": 0
     },
     {
@@ -5187,7 +5186,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 779,
+      "downloads": 780,
       "cdnHits": 9
     },
     {
@@ -5232,7 +5231,7 @@
       ],
       "version": "1.2.9",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 683,
+      "downloads": 687,
       "cdnHits": 0
     },
     {
@@ -5378,14 +5377,14 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 303,
+      "downloads": 306,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "vloBiDEVWFndkXH0dgjKRvNQLzeIgdtI01toH8Q0tIl/z9ZieamS3X/xWKDIBV14ZzN6osDNyq8bManDnyvNBQ==",
-    "signedAt": "2026-12-04T09:25:24.178Z"
+    "sig": "B80+wWT+m2zTLdOvaClXt3/NSngGsuigvBBWlzj7PRCrn95fHPs57QbFRS8IHwtAop1jon4K7zTuLc98jFIaBw==",
+    "signedAt": "2026-12-04T10:16:14.693Z"
   }
 }
