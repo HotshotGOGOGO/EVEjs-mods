@@ -232,5 +232,11 @@
     "publicKey": "",
     "repo": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
     "firstSeen": "2026-12-04"
+  },
+  "au-mx7ask87sodj": {
+    "keyId": "4dc2a450ce0a",
+    "publicKey": "",
+    "repo": "zhukai121/evejs-mod-ship-operations-assistant-261126",
+    "firstSeen": "2026-12-05"
   }
 }
