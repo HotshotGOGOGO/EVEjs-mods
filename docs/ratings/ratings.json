@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796392875992,
+  "generatedAt": 1796438368001,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -17,17 +17,17 @@
       ]
     },
     "better-loot": {
-      "stars": 3,
+      "stars": 4,
       "comments": 0,
       "average": 5,
-      "count": 3,
+      "count": 4,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        3
+        4
       ]
     },
     "bug-fixes": {
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 9,
+      "stars": 10,
       "comments": 3,
       "average": 5,
-      "count": 9,
+      "count": 10,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        9
+        10
       ]
     },
     "evejs-autolockfire-cn": {
@@ -354,10 +354,10 @@
     },
     "evejs-npc-fleet": {
       "stars": 1,
-      "comments": 1,
+      "comments": 0,
       "average": 5,
       "count": 1,
-      "withText": 1,
+      "withText": 0,
       "histogram": [
         0,
         0,
@@ -664,6 +664,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "mSTEwKBulI9tWDuF1WPm/I3jtrT16Pw9jVn9LKvccg1Brc2Hs4gD3VOD7SpESmEGwEaCo1n55cUQi8avTOmnBQ=="
+    "sig": "ByGuFcDaNRju0NLM8BbWQdXAu0fjtfKDkrNS0DOHm47c8HXBYlk4UeILtihc+d6rPV8747yzSKws5cyGcXXNAA=="
   }
 }

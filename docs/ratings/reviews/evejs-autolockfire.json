@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796232812443,
+  "generatedAt": 1796426006201,
   "modId": "evejs-autolockfire",
   "reviews": [
     {
@@ -56,7 +56,7 @@
     }
   ],
   "stars": {
-    "count": 9,
+    "count": 10,
     "keys": [
       "ebaf9008a4f1",
       "6a316d31c8c0",
@@ -66,12 +66,13 @@
       "9feea2acf831",
       "07990b69f61c",
       "d67bd04bf655",
-      "419409f58250"
+      "419409f58250",
+      "7574e147149e"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "xEt1Xm7XK+liQ6+0Yf0z8Mgfi1Ki1m3mT45PwRapJF1saE6KbQmw3RL2fSt8LOIErb7dGdyo0jHsHbXYGoLPBQ=="
+    "sig": "j6+EqKefgBIpqPVv/8cWZ11NuBnEHb/J/Hh6c1N/VXlMfIMdZtiAR53/ut/sNMBPCiLFn2THIQJ8MvoaPJ25BA=="
   }
 }
