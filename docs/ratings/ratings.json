@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796438368001,
+  "generatedAt": 1796466816752,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 10,
+      "stars": 11,
       "comments": 3,
       "average": 5,
-      "count": 10,
+      "count": 11,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        10
+        11
       ]
     },
     "evejs-autolockfire-cn": {
@@ -171,17 +171,17 @@
       ]
     },
     "evejs-courier-ai": {
-      "stars": 2,
+      "stars": 3,
       "comments": 0,
       "average": 5,
-      "count": 2,
+      "count": 3,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        2
+        3
       ]
     },
     "evejs-da-fei-yu-zhu-quan-bu-shu": {
@@ -353,6 +353,20 @@
       ]
     },
     "evejs-npc-fleet": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "evejs-perf-fix": {
       "stars": 1,
       "comments": 0,
       "average": 5,
@@ -664,6 +678,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "ByGuFcDaNRju0NLM8BbWQdXAu0fjtfKDkrNS0DOHm47c8HXBYlk4UeILtihc+d6rPV8747yzSKws5cyGcXXNAA=="
+    "sig": "Y90jKPlaNhpEzzODfK9LW426fIImaLP/DP/Diqhju3N8Yc9C65MK3eeL4iQd9oqIzvnMxYDa427oD2yto27TBQ=="
   }
 }

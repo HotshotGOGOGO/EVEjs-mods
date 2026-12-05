@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796309858282,
+  "generatedAt": 1796458012275,
   "modId": "evejs-courier-ai",
   "reviews": [],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "bc816da2a7bc",
-      "26601c6603cf"
+      "26601c6603cf",
+      "77b49fcc6aee"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Xd15qSOD/9NCM+Ik4UxY307pKDCuaIX646dO4p6NMwCOCpsDfXu3gxWE3VD9l97D2jOnAycAFGmzqpl7G5HWDg=="
+    "sig": "QxC/12wtxzQRDAbq5+F3HMltQpXl0G+Kk3ryejv6rZSTMXFB3ux66B9NoIes9/wmdwvopPWgtFmdOKctQBMPAg=="
   }
 }
