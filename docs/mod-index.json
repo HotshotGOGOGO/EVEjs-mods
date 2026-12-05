@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-05T16:17:51.176Z",
+  "publishedAt": "2026-12-05T16:22:40.811Z",
   "mods": [
     {
       "author": {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2414,
+      "downloads": 2415,
       "cdnHits": 0
     },
     {
@@ -4744,7 +4744,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 653,
+      "downloads": 654,
       "cdnHits": 2
     },
     {
@@ -5438,7 +5438,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "rqAA2psIbglq68UJF1Gn7r4gXj99cY2kTz4WGBIm1WSgp1Rgp2YbkQPsTOnC/4j/fengGZSo5lD6ONtGazuJAA==",
-    "signedAt": "2026-12-05T16:17:51.183Z"
+    "sig": "dseBPC/IBEOZMzK9HoucgrLdNld1f+Q9KZy1TipvXgQR3+7YFY/K6H09hB4c6oJhaw3sGi5+FbAmWWolmfBQDg==",
+    "signedAt": "2026-12-05T16:22:40.818Z"
   }
 }
