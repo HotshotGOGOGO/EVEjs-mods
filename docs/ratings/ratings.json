@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796466816752,
+  "generatedAt": 1796558396529,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -227,17 +227,17 @@
       ]
     },
     "evejs-faction-sim": {
-      "stars": 8,
+      "stars": 9,
       "comments": 6,
       "average": 5,
-      "count": 8,
+      "count": 9,
       "withText": 6,
       "histogram": [
         0,
         0,
         0,
         0,
-        8
+        9
       ]
     },
     "evejs-hyperion-ship": {
@@ -340,10 +340,10 @@
     },
     "evejs-npc": {
       "stars": 1,
-      "comments": 2,
+      "comments": 3,
       "average": 5,
       "count": 1,
-      "withText": 2,
+      "withText": 3,
       "histogram": [
         0,
         0,
@@ -520,18 +520,32 @@
         1
       ]
     },
+    "missile-aoe": {
+      "stars": 0,
+      "comments": 1,
+      "average": 0,
+      "count": 0,
+      "withText": 1,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
     "mission-content-repair": {
-      "stars": 12,
+      "stars": 13,
       "comments": 8,
       "average": 5,
-      "count": 12,
+      "count": 13,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        12
+        13
       ]
     },
     "mobile-tractor-enhancement": {
@@ -678,6 +692,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Y90jKPlaNhpEzzODfK9LW426fIImaLP/DP/Diqhju3N8Yc9C65MK3eeL4iQd9oqIzvnMxYDa427oD2yto27TBQ=="
+    "sig": "J2+1Ab+g0Gy0VOXb7gzmgGacbsKFR1x2464gRqqpsViql7zb/AyPTDIdj1LCOjlN7EXvBlBbu48Eq5g2s/QJBw=="
   }
 }

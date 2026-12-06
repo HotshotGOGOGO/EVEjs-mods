@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1796551742235,
+  "modId": "missile-aoe",
+  "reviews": [
+    {
+      "id": "rv-1796551740462-5080",
+      "keyId": "8244d67fd13a",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.0.1",
+      "date": "2026-12-06",
+      "body": "连自己都炸",
+      "edited": false
+    }
+  ],
+  "stars": {
+    "count": 0,
+    "keys": []
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "QyYBR9QaN4LjQYQsdD2eEaepXPCsN+piEW2Ji06rSAUEzPqCdM0ZKNWhMleANqVHwrHf7L3WpvKN+68DdRJODg=="
+  }
+}

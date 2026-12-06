@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1792169059303,
+  "generatedAt": 1796543089958,
   "modId": "evejs-npc",
   "reviews": [
+    {
+      "id": "rv-1796543088083-5080",
+      "keyId": "8244d67fd13a",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "1.0.2",
+      "date": "2026-12-06",
+      "body": "司马的，没做完放上来干嘛",
+      "edited": false
+    },
     {
       "id": "rv-1792169053861-11644",
       "keyId": "cb6d693a08cc",
@@ -37,6 +49,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "zglACF+Zk5180kbCs9fKpU3h4EJ87ybkzic5sT1Xr5G+LeVvQbuLlUHvD0Bn7IEBAdZaw0Zmi/i7lHvtwvxnCw=="
+    "sig": "cRFmukARl2xrpzyksaAbzGN6CSYvi7oFEcF8HNVfDbcM+vmHo3KHzaV0LAZu9SB5BS0m4/higols6DazXYi3Cw=="
   }
 }
