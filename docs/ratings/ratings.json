@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796558396529,
+  "generatedAt": 1796585170361,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -31,17 +31,17 @@
       ]
     },
     "bug-fixes": {
-      "stars": 1,
+      "stars": 2,
       "comments": 1,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 1,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "chat-edge-lane-fix": {
@@ -170,6 +170,20 @@
         7
       ]
     },
+    "evejs-bastion-10s": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-courier-ai": {
       "stars": 3,
       "comments": 0,
@@ -199,17 +213,17 @@
       ]
     },
     "evejs-dafeiyu-armory": {
-      "stars": 1,
+      "stars": 2,
       "comments": 2,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 2,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-ded-ladder": {
@@ -692,6 +706,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "J2+1Ab+g0Gy0VOXb7gzmgGacbsKFR1x2464gRqqpsViql7zb/AyPTDIdj1LCOjlN7EXvBlBbu48Eq5g2s/QJBw=="
+    "sig": "jbeIrOsNMvD9nVB14OPr4oQ9HJEYCFvDFw1p5LIdO7dZQQvBtsxE3CGeDLV/j+cbbsX2qdC5kMN6QasqQDA4AQ=="
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796203971948,
+  "generatedAt": 1796561963274,
   "modId": "evejs-dafeiyu-armory",
   "reviews": [
     {
@@ -39,14 +39,15 @@
     }
   ],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "cb11850220d4"
+      "cb11850220d4",
+      "9aeca979d549"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "dVWiDcPpxJSZQPyQMQdJQ9AdR5Ql0Zjto+LVp/5/7i3gvgKneqt1orEzBT842QoPaAcYUCRa1/kX48anPiM7DA=="
+    "sig": "/uaF0Mb1p/Rv2SWjF1DG207lPuOIe4bGHd/HMcJkbGEhR45mtY2qpa1LXJQTMz1xnhfb69OS4KrC3LMaHdCHBA=="
   }
 }
