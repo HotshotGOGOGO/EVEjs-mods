@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795106202362,
+  "generatedAt": 1796651196740,
   "modId": "jita-night-market",
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "rv-1796651194020-1168",
+      "keyId": "e26303e998bd",
+      "author": "",
+      "corp": "",
+      "country": "CN",
+      "stars": 5,
+      "version": "0.1.1",
+      "date": "2026-12-07",
+      "body": "挺好用的mod。请更新兼容一下新版服务端，谢谢",
+      "edited": false
+    }
+  ],
   "stars": {
     "count": 1,
     "keys": [
@@ -12,6 +25,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "JpBdC+7eQhz620l61y2nULMPBO85Fpb7LOBC7Yu86373VaC7fgv793XaTRvPtVoSBpswXqHXxVEybiHbDiVUDQ=="
+    "sig": "jaofMi56CL8r+cUmF6kz4DmVgcFHytj1yT+ztFcWeOt1K+DC+g+hv1XDjvgRmS7czBCnSJrf+hzgB/MOWnh7AQ=="
   }
 }
