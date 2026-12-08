@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796651196740,
+  "generatedAt": 1796735164793,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -464,6 +464,20 @@
         1
       ]
     },
+    "evejs-stargate-jump-anywhere": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-te-gong-jian-chuan-bao": {
       "stars": 2,
       "comments": 4,
@@ -549,17 +563,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 13,
+      "stars": 14,
       "comments": 8,
       "average": 5,
-      "count": 13,
+      "count": 14,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        13
+        14
       ]
     },
     "mobile-tractor-enhancement": {
@@ -706,6 +720,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "zPFX8ePxqpEM0m75G2yp7OeLwTCrSNQb8c/AXDranXEL1VolyhJAeaGNaBdsxbPd0cHbDy26hzXm4ZZWkwnvAg=="
+    "sig": "0AhZdkO+g7FIiGkd+/sbTWyIGbXSc5rpSpUOEvja33X3UMzQ2NP+2sws+OBUBMAS5V5LbizQrFmozToQUJlaAw=="
   }
 }
