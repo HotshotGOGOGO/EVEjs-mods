@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796231139899,
+  "generatedAt": 1796785946916,
   "sponsors": [
     {
       "id": "sponsor-01",
@@ -319,11 +319,17 @@
       "name": "诗仙太白",
       "amount": 20,
       "currency": "CNY"
+    },
+    {
+      "id": "sponsor-54",
+      "name": "T*S",
+      "amount": 50,
+      "currency": "CNY"
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "QwpvQS9rO+3LRz629fISMTTdpMJdWQ5uVPWU11ZDI4rn69cPuWgnzNg8O1IsNSmLliEhe+rrUmdLzZcLk7N3BA=="
+    "sig": "dNLpoJrDN0SHs5O9/mNsFqcSYvRJ+XR4XFsVCR03e3QhkS/8+dLhT3nReERH+ReTyySLHpk563Ts1JwWPIHLAg=="
   }
 }
