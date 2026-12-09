@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-09T03:02:17.413Z",
+  "publishedAt": "2026-12-09T03:59:21.391Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 490,
+      "downloads": 491,
       "cdnHits": 0
     },
     {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.3",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 118,
+      "downloads": 120,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2519,
+      "downloads": 2521,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2044,
+      "downloads": 2045,
       "cdnHits": 3174
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1067,
+      "downloads": 1070,
       "cdnHits": 6
     },
     {
@@ -1673,7 +1673,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-agent-portraits",
-      "downloads": 291,
+      "downloads": 292,
       "cdnHits": 0
     },
     {
@@ -1984,7 +1984,7 @@
       ],
       "version": "0.1.6",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 118,
+      "downloads": 120,
       "cdnHits": 0
     },
     {
@@ -2814,7 +2814,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 454,
+      "downloads": 455,
       "cdnHits": 0
     },
     {
@@ -4008,6 +4008,52 @@
     },
     {
       "author": {
+        "id": "au-mx4egpnw3n94",
+        "keyId": "4ca52951d2b9",
+        "name": "没名堂"
+      },
+      "category": "玩法",
+      "changelog": "00 矿带要按新规则刷新需要在本星系执行/miningreset",
+      "conflicts": [],
+      "delisted": false,
+      "description": "所有卫星的月矿统一为 20 种全品种均分产出；00 星系的小行星带改为从全宇宙矿石家族等权随机抽 2-4 种、品质逐块随机，石头总数与几何不变。",
+      "displayName": "月矿全品种与00矿带随机",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade/releases/download/v1.0.1/evejs-moon-ore-belt-grade-1.0.1.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261130.2"
+      ],
+      "featured": false,
+      "highlights": [],
+      "history": [],
+      "id": "evejs-moon-ore-belt-grade",
+      "publishedAt": "2026-12-09",
+      "readme": [
+        "把「月矿只有 2–4 种」和「00 小行星带矿种品质固定」这两件事一次性改掉：所有卫星都出 20 种全品种月矿，00 的每条小行星带都从全宇宙矿石里随机重掷矿种与品质。只走注入总线追加代码，不改服务端文件一个字节。"
+      ],
+      "repo": "https://github.com/HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
+      "requiresRestart": true,
+      "sha256": "35dc3655014a7e0ffea56bb96fad8ab69071da1ad57a0e7ed77f5a6a351dd648",
+      "sizeBytes": 20621,
+      "tags": [
+        "月矿",
+        "采矿",
+        "小行星带",
+        "00",
+        "随机"
+      ],
+      "version": "1.0.1",
+      "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
+      "downloads": 0,
+      "cdnHits": 0
+    },
+    {
+      "author": {
         "id": "au-muwt2r89fjz0",
         "keyId": "62c4ee92863e",
         "name": "正在北极拔草"
@@ -4110,7 +4156,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 508,
+      "downloads": 509,
       "cdnHits": 6
     },
     {
@@ -4311,7 +4357,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 338,
+      "downloads": 339,
       "cdnHits": 0
     },
     {
@@ -4568,7 +4614,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 439,
+      "downloads": 440,
       "cdnHits": 0
     },
     {
@@ -4684,7 +4730,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 582,
+      "downloads": 583,
       "cdnHits": 0
     },
     {
@@ -5209,7 +5255,7 @@
       ],
       "version": "1.0.0",
       "source": "Arasaka-vip/evejs-mod-evejs-pi-colony-limit",
-      "downloads": 189,
+      "downloads": 190,
       "cdnHits": 0
     },
     {
@@ -5344,7 +5390,7 @@
       ],
       "version": "1.3.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 879,
+      "downloads": 880,
       "cdnHits": 0
     },
     {
@@ -5497,7 +5543,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "K/vPTKZB/OUXx7Vv0LQ2nL1fKvBdspw0bfpKkNx6wp/7KDuEhLhBM7mSzmIB/bsYYVaFDjS/iRYf4389RzUSDA==",
-    "signedAt": "2026-12-09T03:02:17.419Z"
+    "sig": "JjVM7Tq/XDhs4NEOESkSLpdSsZFKCSyvbVlnsvxlX2L+F027S422wre74sMugLlbL9n6DE2Tepb5FG9qX9vnDw==",
+    "signedAt": "2026-12-09T03:59:21.399Z"
   }
 }
