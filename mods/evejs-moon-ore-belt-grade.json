@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mx4egpnw3n94",
+    "keyId": "4ca52951d2b9",
+    "name": "没名堂"
+  },
+  "displayName": "月矿全品种与00矿带随机",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade/releases/download/v1.0.1/evejs-moon-ore-belt-grade-1.0.1.zip"
+    }
+  ],
+  "id": "evejs-moon-ore-belt-grade",
+  "publishedAt": "2026-12-09",
+  "schemaVersion": 1,
+  "sha256": "35dc3655014a7e0ffea56bb96fad8ab69071da1ad57a0e7ed77f5a6a351dd648",
+  "sizeBytes": 20621,
+  "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
+  "submittedAt": "2026-12-09T03:55:58.158Z",
+  "version": "1.0.1"
+}
