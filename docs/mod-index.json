@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-10T03:17:09.096Z",
+  "publishedAt": "2026-12-10T08:03:13.798Z",
   "mods": [
     {
       "author": {
@@ -137,7 +137,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autolockfire-cn",
-      "downloads": 494,
+      "downloads": 495,
       "cdnHits": 0
     },
     {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.3",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 122,
+      "downloads": 123,
       "cdnHits": 0
     },
     {
@@ -222,7 +222,7 @@
       "tags": [],
       "version": "1.1.0",
       "source": "rzwm/evejs-mod-evejs-beijing-time",
-      "downloads": 543,
+      "downloads": 544,
       "cdnHits": 0
     },
     {
@@ -281,7 +281,7 @@
       "tags": [],
       "version": "0.18.5",
       "source": "MateralCMX/evejs-mod-bug-fixes",
-      "downloads": 1302,
+      "downloads": 1303,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2548,
+      "downloads": 2551,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2068,
+      "downloads": 2073,
       "cdnHits": 3192
     },
     {
@@ -480,7 +480,7 @@
       "tags": [],
       "version": "1.0.3",
       "source": "guihaitianyi-cmd/evejs-mod-evejs-evejs-hacking-suite-1-0-3",
-      "downloads": 395,
+      "downloads": 396,
       "cdnHits": 0
     },
     {
@@ -526,7 +526,7 @@
       ],
       "version": "1.0.0",
       "source": "ffiijkbaby/evejs-mod-evejs-evejs-nf-crew",
-      "downloads": 41,
+      "downloads": 42,
       "cdnHits": 0
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1076,
+      "downloads": 1077,
       "cdnHits": 6
     },
     {
@@ -661,7 +661,7 @@
       ],
       "version": "1.0.0",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 214,
+      "downloads": 215,
       "cdnHits": 0
     },
     {
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2712,
+      "downloads": 2713,
       "cdnHits": 3424
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.0",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 786,
+      "downloads": 804,
       "cdnHits": 0
     },
     {
@@ -1027,7 +1027,7 @@
       "tags": [],
       "version": "1.2.2",
       "source": "huihuangdi/evejs-mod-npc-bounty-tuning",
-      "downloads": 270,
+      "downloads": 271,
       "cdnHits": 0
     },
     {
@@ -1255,7 +1255,7 @@
       "tags": [],
       "version": "0.7.2",
       "source": "huihuangdi/evejs-mod-npc-loot-rules-261028",
-      "downloads": 465,
+      "downloads": 466,
       "cdnHits": 0
     },
     {
@@ -1527,7 +1527,7 @@
       ],
       "version": "1.0.10",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1640,
+      "downloads": 1641,
       "cdnHits": 2
     },
     {
@@ -1572,7 +1572,7 @@
       ],
       "version": "1.0.0",
       "source": "kokoandqiong/evejs-mod-evejs-sov-workforce-fix",
-      "downloads": 202,
+      "downloads": 203,
       "cdnHits": 0
     },
     {
@@ -1673,7 +1673,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-agent-portraits",
-      "downloads": 300,
+      "downloads": 301,
       "cdnHits": 0
     },
     {
@@ -1723,7 +1723,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 618,
+      "downloads": 619,
       "cdnHits": 0
     },
     {
@@ -1796,7 +1796,7 @@
       ],
       "version": "1.3.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 3165,
+      "downloads": 3171,
       "cdnHits": 6
     },
     {
@@ -1938,7 +1938,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 355,
+      "downloads": 356,
       "cdnHits": 0
     },
     {
@@ -1986,7 +1986,7 @@
       ],
       "version": "0.2.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 20,
+      "downloads": 24,
       "cdnHits": 0
     },
     {
@@ -2032,7 +2032,7 @@
       ],
       "version": "0.1.7",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 156,
+      "downloads": 165,
       "cdnHits": 0
     },
     {
@@ -2085,7 +2085,7 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 17,
+      "downloads": 24,
       "cdnHits": 0
     },
     {
@@ -2367,7 +2367,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 138,
+      "downloads": 139,
       "cdnHits": 0
     },
     {
@@ -2567,7 +2567,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 136,
+      "downloads": 139,
       "cdnHits": 0
     },
     {
@@ -2709,7 +2709,7 @@
       ],
       "version": "1.0.1",
       "source": "doomo-o/evejs-mod-missile-aoe",
-      "downloads": 110,
+      "downloads": 111,
       "cdnHits": 0
     },
     {
@@ -2813,7 +2813,7 @@
       ],
       "version": "5.2.1",
       "source": "JonnyTC/evejs-mod-evejs-colossus-capital-fit",
-      "downloads": 274,
+      "downloads": 275,
       "cdnHits": 0
     },
     {
@@ -2915,7 +2915,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 464,
+      "downloads": 466,
       "cdnHits": 0
     },
     {
@@ -3257,7 +3257,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 961,
+      "downloads": 963,
       "cdnHits": 0
     },
     {
@@ -3455,7 +3455,7 @@
       "tags": [],
       "version": "0.7.3",
       "source": "huihuangdi/evejs-mod-evejs-scylla-marauder",
-      "downloads": 158,
+      "downloads": 159,
       "cdnHits": 0
     },
     {
@@ -3501,7 +3501,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 781,
+      "downloads": 782,
       "cdnHits": 12
     },
     {
@@ -4044,7 +4044,7 @@
       ],
       "version": "1.1.6",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1109,
+      "downloads": 1114,
       "cdnHits": 6
     },
     {
@@ -4150,7 +4150,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 25,
+      "downloads": 28,
       "cdnHits": 0
     },
     {
@@ -4257,7 +4257,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 516,
+      "downloads": 517,
       "cdnHits": 6
     },
     {
@@ -4315,16 +4315,16 @@
         "name": "Mimataer"
       },
       "category": "舰船",
-      "changelog": "全新版本，优化了图标以及武器名称",
+      "changelog": "还原超雄蓝盾与破盾末日，三艘舰船尤尔节黑金涂装",
       "conflicts": [],
       "delisted": false,
-      "description": "流浪者势力三艘舰船（克莱奥/斯堤克斯/塔尔塔罗斯）、三型流浪者能量炮（短剑之辉/圣光双刃曲剑/勒克斯之矛）、三型聚焦晶石与六项技能；含 Drifter 舰船树、独立图标；全部可在 LP 商店兑换。",
+      "description": "流浪者势力三艘舰船、武器、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
       "displayName": "流浪者舰船树",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.0.0/evejs-xin-shi-li-chuan-1.0.0.zip"
+          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.3.25/evejs-xin-shi-li-chuan-1.3.25.zip"
         }
       ],
       "evejsVersions": [
@@ -4339,10 +4339,11 @@
         "六项新技能：流浪者护卫舰/巡洋舰/战列舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛操作",
         "炮操作技能链：短剑之辉操作 V → 解锁圣光双刃曲剑操作；圣光双刃曲剑操作 V → 解锁勒克斯之矛操作",
         "武器升级：流浪者火力系统（Drifter Firepower System），提升流浪者武器的射速和伤害",
+        "三型 YC121 尤尔节涂装：克莱奥/斯堤克斯/塔尔塔罗斯各一条，只进 LP 商店，不上市场",
+        "超盾与自动末日武器：三艘船独立超盾池，破盾时自动对最后攻击者触发一次末日武器；蓝盾第三层 UI 后续补",
+        "涂装 LP 参考价：克莱奥 20,000 LP + 50M ISK；斯堤克斯 50,000 LP + 120M ISK；塔尔塔罗斯 200,000 LP + 300M ISK",
         "获取方式：全部 16 个类型加入 178 个公司的 LP 商店，用 LP + ISK 兑换，不需要蓝图制造",
-        "LP 参考价：舰船 5万/15万/50万 LP，武器 5千/1.5万/4万 LP，技能 2千-10万 LP，弹药与流浪者火力系统 5千-1万 LP",
-        "客户端新增 Drifters 势力舰船树页，三艘船按护卫舰/巡洋舰/战列舰分组显示",
-        "武器图标、技能前置、信息页加成和客户端静态表由服务端启动时自动发布，客户端 build 3724492 可用"
+        "LP 参考价：舰船 5万/15万/50万 LP，武器 5千/1.5万/4万 LP，技能 2千-10万 LP，弹药与流浪者火力系统 5千-1万 LP"
       ],
       "history": [],
       "id": "evejs-xin-shi-li-chuan",
@@ -4352,12 +4353,12 @@
       ],
       "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
       "requiresRestart": true,
-      "sha256": "28d823ded22638c87b786300ac886732df949bdf5e1aca5881c98a5bfbf80ad1",
-      "sizeBytes": 130461,
+      "sha256": "e8bfd5c72c3fd8d17754063873bb358f84d441304d064e82998ea541458f5e5f",
+      "sizeBytes": 138366,
       "tags": [],
-      "version": "1.0.0",
+      "version": "1.3.25",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 69,
+      "downloads": 83,
       "cdnHits": 0
     },
     {
@@ -4402,7 +4403,7 @@
       ],
       "version": "1.1.1",
       "source": "ZherryAbyss/evejs-mod-evejs-estimatedprice",
-      "downloads": 58,
+      "downloads": 60,
       "cdnHits": 0
     },
     {
@@ -4451,7 +4452,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-mobile-tractor-enhancement",
-      "downloads": 761,
+      "downloads": 762,
       "cdnHits": 0
     },
     {
@@ -4510,7 +4511,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 345,
+      "downloads": 347,
       "cdnHits": 0
     },
     {
@@ -4602,7 +4603,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 610,
+      "downloads": 612,
       "cdnHits": 0
     },
     {
@@ -4711,7 +4712,7 @@
       ],
       "version": "1.0.0",
       "source": "xfeiyu4008/evejs-mod-evejs-perfect-mutation-261028",
-      "downloads": 245,
+      "downloads": 246,
       "cdnHits": 0
     },
     {
@@ -4767,7 +4768,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 451,
+      "downloads": 452,
       "cdnHits": 0
     },
     {
@@ -4999,7 +5000,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 722,
+      "downloads": 724,
       "cdnHits": 2
     },
     {
@@ -5316,7 +5317,7 @@
       ],
       "version": "1.1.0",
       "source": "lxm970112-hub/evejs-mod-evejs-wormhole-anomaly-repair-261028",
-      "downloads": 279,
+      "downloads": 280,
       "cdnHits": 0
     },
     {
@@ -5498,7 +5499,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 842,
+      "downloads": 844,
       "cdnHits": 9
     },
     {
@@ -5543,7 +5544,7 @@
       ],
       "version": "1.3.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 903,
+      "downloads": 904,
       "cdnHits": 0
     },
     {
@@ -5696,7 +5697,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "L15ur9xsk7x9ffq1gK0UC5h5Gtz/GvRfufyROmjsa6I3Sa78rc006ShNM/r9kfD49kLK9hcjnA44PIl74wiQBQ==",
-    "signedAt": "2026-12-10T03:17:09.104Z"
+    "sig": "oFpp4rRdccd3MWznrb+w2ic++HW/PkvZvLBpxovJF4VDSk5oamWO79MT7oOXb/ezPZudONvS4euv2LOeDMZbDQ==",
+    "signedAt": "2026-12-10T08:03:13.805Z"
   }
 }
