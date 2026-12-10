@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796735164793,
+  "generatedAt": 1796835859209,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 11,
+      "stars": 12,
       "comments": 3,
       "average": 5,
-      "count": 11,
+      "count": 12,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        11
+        12
       ]
     },
     "evejs-autolockfire-cn": {
@@ -720,6 +720,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "0AhZdkO+g7FIiGkd+/sbTWyIGbXSc5rpSpUOEvja33X3UMzQ2NP+2sws+OBUBMAS5V5LbizQrFmozToQUJlaAw=="
+    "sig": "Ct0GPf3r/BSx72mk01L2tMvEBxXlqpCqikuNw/B6CjcuYP3TMrBMLmQ47MhhF24R/e7g/tCaKOBiaQDR/6r7Dg=="
   }
 }
