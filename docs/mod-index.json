@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-10T14:37:37.796Z",
+  "publishedAt": "2026-12-10T14:41:35.578Z",
   "mods": [
     {
       "author": {
@@ -1988,7 +1988,7 @@
       ],
       "version": "0.2.1",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 35,
+      "downloads": 36,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "0.1.8",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 176,
+      "downloads": 177,
       "cdnHits": 0
     },
     {
@@ -2087,7 +2087,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 34,
+      "downloads": 35,
       "cdnHits": 0
     },
     {
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "t0h6NMG96In+m9vmyPpiLkxlGSR5/Q5TmAKRxB8SiNMoWRHadktOC3AdMB7U8zvyZfIBawSdqzEQLQD9pTlFCA==",
-    "signedAt": "2026-12-10T14:37:37.805Z"
+    "sig": "7xlfTeRzMBMGwwKzM7Jp6Yj6seAZjRBbUxMESg8sA1olnTH3EgoCOK8SyMqP/Ut8J76qMZv7lzX1Ie/H8SMAAQ==",
+    "signedAt": "2026-12-10T14:41:35.585Z"
   }
 }
