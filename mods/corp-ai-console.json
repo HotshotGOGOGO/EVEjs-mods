@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-console/releases/download/v0.2.1/corp-ai-console-0.2.1.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-console/releases/download/v0.2.2/corp-ai-console-0.2.2.zip"
     }
   ],
   "id": "corp-ai-console",
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "schemaVersion": 1,
-  "sha256": "01f0efb11c7c4aead488cab06427524aa922539e8f161bd52653750aa0aed22a",
-  "sizeBytes": 43948,
+  "sha256": "9a21a88c13570f9130c71b7c93d02e2d6bca3c6540e90524b17f535ff7a582b8",
+  "sizeBytes": 57986,
   "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-  "submittedAt": "2026-12-10T14:27:16.949Z",
-  "version": "0.2.1"
+  "submittedAt": "2026-12-11T03:05:07.539Z",
+  "version": "0.2.2"
 }
