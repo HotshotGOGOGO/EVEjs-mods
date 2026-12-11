@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.8/corp-ai-combat-0.1.8.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.9/corp-ai-combat-0.1.9.zip"
     }
   ],
   "id": "corp-ai-combat",
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "schemaVersion": 1,
-  "sha256": "784fd5a2fe0c5fc55df4a717073b7bea23a210f278137529e0abea7229131050",
-  "sizeBytes": 49425,
+  "sha256": "1ba691e17ffd1c1738faad125b639e717a0c1276add5a98153ad6429e387cbc7",
+  "sizeBytes": 60866,
   "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-  "submittedAt": "2026-12-10T14:33:16.739Z",
-  "version": "0.1.8"
+  "submittedAt": "2026-12-11T03:14:26.840Z",
+  "version": "0.1.9"
 }
